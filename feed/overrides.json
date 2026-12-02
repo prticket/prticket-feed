@@ -1,0 +1,50 @@
+{
+ "_help": "Per-event fixes, keyed by the event's URL slug (boletos.prticket.com/events/es/<slug>). Fields: category (conciertos | teatro | deportes | festivales | comedia | gastronomia | familia | otros), featured (true = more likely in the 'No te lo pierdas' panel), hidden (true = leave off the front page), badge (short label on the card), title, location, banner, status (on_sale | coming_soon | sold_out), price_from (number; 0 shows 'Gratis'), dates (list of 'YYYY-MM-DDTHH:MM' when the page text can't be read), recurring_label, ongoing (label for listings with no single date, e.g. park entry, streaming or season passes; they show after dated events), include (true = add an event that isn't linked from the palco4 front page). Entries for events that are no longer listed are simply ignored. Best long-term fix: tag each event with its category in the palco4 backoffice so no override is needed.",
+
+ "encuentro-tunas":          {"category": "conciertos"},
+ "concierto-tuna":           {"category": "conciertos", "title": "Concierto Generacional: 65 Aniversario Tuna UPR"},
+ "entrelazos-concierto":     {"category": "conciertos"},
+ "perreo":                   {"category": "conciertos", "title": "Maximilian: Perreo Sunset · Xmas White Party"},
+ "bailabledenavidad":        {"category": "conciertos", "badge": "Navidad"},
+ "gomba-aniversario":        {"category": "conciertos", "title": "Gomba Jahbari: 30 Aniversario"},
+ "rickycolonesencia":        {"category": "conciertos"},
+ "nacionaldelbailador":      {"category": "conciertos"},
+ "cantaresdenavidad":        {"category": "conciertos", "title": "José Juan Tañón: Cantares de Navidad"},
+
+ "rocky-horror":             {"category": "teatro"},
+ "musicos-ambulantes":       {"category": "teatro", "badge": "Musical"},
+ "primavera":                {"category": "teatro", "price_from": 0},
+ "quien-mato-a-rene":        {"category": "teatro", "title": "Reynold Alexander: ¿Quién mató a René Monclova?", "location": "Teatro Yagüez, Mayagüez · Teatro Tapia, San Juan"},
+ "santurcia":                {"category": "teatro", "recurring_label": "Vie y sáb", "dates": ["2026-12-04T20:00", "2026-12-05T20:00", "2026-12-11T20:00", "2026-12-12T20:00", "2026-12-18T20:00", "2026-12-19T20:00"]},
+ "montaplatos":              {"category": "teatro", "price_from": 0, "badge": "Entrada libre"},
+
+ "fo-que-rico":              {"category": "comedia", "title": "Fo' Que Rico: Totalmente Cancelables"},
+ "nochesdeimpro":            {"category": "comedia"},
+ "losmasbuscados":           {"category": "comedia"},
+ "supernatural":             {"category": "comedia", "location": "Bambalinas, Aguada · Studio 58, Guayama · Abracadabra, San Juan"},
+ "hazme-cafe":               {"category": "comedia"},
+ "cristiano":                {"category": "comedia", "title": "Kiko Blade: Cristiano a Medias"},
+ "ndi-morovis":              {"category": "comedia"},
+ "deps":                     {"category": "comedia"},
+ "guaynabito-corozal":       {"category": "comedia", "title": "Gianluca Perotti: El Guaynabito de Corozal", "location": "Streaming en línea", "ongoing": "Streaming · acceso por 48 horas", "badge": "Streaming"},
+ "bundle-borimbiano":        {"category": "comedia", "title": "El Guaynabito de Corozal + Me Casé con una Boricua", "location": "Streaming en línea · 2 shows", "ongoing": "Streaming · acceso por 48 horas", "badge": "2 shows"},
+
+ "cangrejeros26":            {"category": "deportes", "badge": "Béisbol", "featured": true},
+ "changos26":                {"category": "deportes", "badge": "BSN"},
+ "jump":                     {"category": "deportes", "title": "JUMP School Invitational '26", "badge": "Por día"},
+ "tcs":                      {"category": "deportes", "title": "The Champions Series: Dallas Pulse vs Cangrejeras", "badge": "Voleibol", "featured": true},
+ "cangrejeras-santurce-27":  {"category": "deportes", "title": "Cangrejeras de Santurce: Abono LVSF 2027", "ongoing": "Abono · Temporada 2027", "badge": "Abono"},
+ "cangrejerasbsnf2026":      {"category": "deportes", "badge": "BSNF"},
+
+ "puertoricosekaijucon":     {"category": "festivales", "featured": true},
+ "makethishappen":           {"category": "festivales"},
+ "winterclash2027":          {"category": "festivales", "badge": "Gaming y lucha"},
+ "convencionholistica":      {"category": "festivales"},
+
+ "vegan-paradise":           {"category": "gastronomia"},
+ "pizza-beer-26":            {"category": "gastronomia", "featured": true},
+
+ "entrada":                  {"category": "familia", "title": "Parque Forestal La Marquesa", "ongoing": "Miércoles a domingo · 9:00 AM a 5:00 PM"},
+ "la-marquesa2":             {"category": "familia", "title": "Gazebos y Área de Juegos", "ongoing": "Alquiler por día"},
+ "la-marquesa3":             {"category": "familia", "title": "Salón de Actividades", "ongoing": "Reservaciones hasta dic 2027"}
+}
