@@ -16,7 +16,8 @@ Safety rules:
   * If one event page fails, the previous entry for that event is kept.
   * Past dates are dropped; events with no upcoming date are left out unless
     overrides.json gives them an 'ongoing' label (park entry, rentals, passes).
-  * Events whose buy button says "Cancelado" are left out.
+  * Events marked "Cancelado" on palco4 go in a separate "cancelled" list (shown with a
+    Cancelado label until their date passes, so buyers don't have to call to ask).
 
 Per-event fixes (category, featured, hidden, dates) go in overrides.json.
 """
@@ -580,7 +581,8 @@ def main(argv=None) -> int:
 
     out = Path(args.out)
     overrides = {k: v for k, v in load_json(Path(args.overrides), {}).items() if not k.startswith("_")}
-    previous = {e["slug"]: e for e in load_json(out, {}).get("events", [])}
+    prev_data = load_json(out, {})
+    previous = {e["slug"]: e for e in prev_data.get("events", []) + prev_data.get("cancelled", [])}
     source = Source(args.source_dir, args.delay)
 
     try:
@@ -595,7 +597,7 @@ def main(argv=None) -> int:
         print("ERROR: no event links found on the front page. events.json left unchanged.", file=sys.stderr)
         return 1
 
-    events, problems = [], []
+    events, cancelled, problems = [], [], []
     for slug in slugs:
         ov = overrides.get(slug, {})
         if ov.get("hidden"):
@@ -611,7 +613,9 @@ def main(argv=None) -> int:
         if not ev:
             continue
         if ev.get("status") == "cancelled":
-            problems.append(f"{slug}: marked Cancelado on palco4, left out")
+            if ev["next"]:
+                cancelled.append(ev)
+                problems.append(f"{slug}: marked Cancelado on palco4, listed as cancelled")
             continue
         if not ev["next"] and not ev.get("ongoing"):
             problems.append(f"{slug}: no upcoming date found (add 'dates' or 'ongoing' in overrides.json if this is wrong)")
@@ -626,7 +630,9 @@ def main(argv=None) -> int:
 
     # Dated events by next date; open-ended listings (park entry, rentals, passes) last.
     events.sort(key=lambda e: (e["next"] or "9999", e["title"]))
-    if len(previous) == len(events) and [previous.get(e["slug"]) for e in events] == events:
+    cancelled.sort(key=lambda e: (e["next"], e["title"]))
+    everything = events + cancelled
+    if len(previous) == len(everything) and [previous.get(e["slug"]) for e in everything] == everything:
         print(f"No changes ({len(events)} events); {out} left as is.")
         return 0
     write_atomic(out, {
@@ -634,11 +640,12 @@ def main(argv=None) -> int:
         "source": f"{BASE}/{LANG}/frontpage",
         "categories": CATEGORIES,
         "events": events,
+        "cancelled": cancelled,  # read by the front page from Dec 2026 on; older copies ignore it
     })
     print(f"Wrote {len(events)} events to {out} ({len(slugs)} links on the front page)")
     for p in problems:
         print("  note: " + p)
-    for e in events:  # one line per event, to check a run at a glance
+    for e in everything:  # one line per event, to check a run at a glance
         when = (e["next"] or e.get("ongoing") or "")[:16]
         print(f"  {e['category']:<11} {when:<16} {e['price_label'] or '-':>7}  {e['status']:<11} {e['title']}  [{e['slug']}]")
     return 0

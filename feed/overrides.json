@@ -11,6 +11,7 @@
  "nacionaldelbailador":      {"category": "conciertos"},
  "cantaresdenavidad":        {"category": "conciertos", "title": "José Juan Tañón: Cantares de Navidad"},
  "bubbles2027":              {"category": "conciertos", "badge": "Fin de año"},
+ "amigos":                   {"category": "conciertos"},
 
  "rocky-horror":             {"category": "teatro"},
  "musicos-ambulantes":       {"category": "teatro", "badge": "Musical"},
