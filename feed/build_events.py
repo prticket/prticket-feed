@@ -459,6 +459,30 @@ def build_event(slug: str, page_html: str, source: Source, today: dt.date, now: 
             status = "sold_out"
         elif status == "on_sale" and label in ("coming soon", "proximamente"):
             status = "coming_soon"
+    # palco4 puts the real state in inline variables; the button text in the HTML is only a
+    # placeholder ("Próximamente") that its JavaScript replaces once a countdown sale has opened.
+    m = re.search(r"sale_status\s*=\s*['\"]?(\d)", page_html)
+    if m and status != "cancelled":
+        code = int(m.group(1))
+        start = re.search(r"initSaleDateLong\s*=\s*['\"]?(-?\d+)", page_html)
+        opens_later = bool(start and int(start.group(1)) > 0)
+        if code == 2 or (code == 5 and opens_later):
+            status = "coming_soon"
+        elif code == 3:
+            status = "sold_out"
+        elif code == 4:  # custom button text typed in the backoffice
+            btn = next((fold(l["text"] or l["title"]) for l in p.links
+                        if re.search(r"comprarEvento\?idEvento=", l["href"])), "")
+            if re.search(r"cancelad|cancel+ed|suspendid", btn):
+                status = "cancelled"
+            elif re.search(r"agotad|sold\s*out", btn):
+                status = "sold_out"
+            elif re.search(r"\bco\w*\s*soon|proxim", btn):  # also catches typos like "Cominmg Soon"
+                status = "coming_soon"
+            else:
+                status = "on_sale"
+        else:  # 0 on sale, 1 box office only, 5 countdown already finished
+            status = "on_sale"
     status = override.get("status", status)
 
     if override.get("dates"):
