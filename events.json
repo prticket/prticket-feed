@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T10:49:03-04:00",
+ "generated_at": "2026-12-02T10:52:12-04:00",
  "source": "https://boletos.prticket.com/events/es/frontpage",
  "categories": [
   {
@@ -661,7 +661,7 @@
    "price_from": 95.0,
    "price_label": "$95",
    "fees_extra": true,
-   "status": "on_sale",
+   "status": "coming_soon",
    "min_age": null,
    "featured": false,
    "badge": "Fin de año",
@@ -761,7 +761,7 @@
    "price_from": 0,
    "price_label": "Gratis",
    "fees_extra": false,
-   "status": "on_sale",
+   "status": "sold_out",
    "min_age": null,
    "featured": false,
    "badge": null,
@@ -795,7 +795,7 @@
    "price_from": 20.0,
    "price_label": "$20",
    "fees_extra": true,
-   "status": "on_sale",
+   "status": "coming_soon",
    "min_age": null,
    "featured": false,
    "badge": "Musical",
@@ -964,7 +964,7 @@
    "price_from": 12.0,
    "price_label": "$12",
    "fees_extra": true,
-   "status": "on_sale",
+   "status": "coming_soon",
    "min_age": null,
    "featured": false,
    "badge": null,
