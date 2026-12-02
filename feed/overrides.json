@@ -10,9 +10,11 @@
  "rickycolonesencia":        {"category": "conciertos"},
  "nacionaldelbailador":      {"category": "conciertos"},
  "cantaresdenavidad":        {"category": "conciertos", "title": "José Juan Tañón: Cantares de Navidad"},
+ "bubbles2027":              {"category": "conciertos", "badge": "Fin de año"},
 
  "rocky-horror":             {"category": "teatro"},
  "musicos-ambulantes":       {"category": "teatro", "badge": "Musical"},
+ "trolls":                   {"category": "teatro", "badge": "Musical"},
  "primavera":                {"category": "teatro", "price_from": 0},
  "quien-mato-a-rene":        {"category": "teatro", "title": "Reynold Alexander: ¿Quién mató a René Monclova?", "location": "Teatro Yagüez, Mayagüez · Teatro Tapia, San Juan"},
  "santurcia":                {"category": "teatro", "recurring_label": "Vie y sáb", "dates": ["2026-12-04T20:00", "2026-12-05T20:00", "2026-12-11T20:00", "2026-12-12T20:00", "2026-12-18T20:00", "2026-12-19T20:00"]},

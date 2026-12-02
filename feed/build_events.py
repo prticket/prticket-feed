@@ -67,6 +67,7 @@ CATEGORY_IDS = {c["id"] for c in CATEGORIES}
 # (accents removed, lower case) — never the venue name, since venues like
 # "Café Teatro El Shorty" host comedy too.
 CATEGORY_RULES = [
+    ("teatro", ["musical"]),  # "Trolls Jr The Musical" is theatre, not a concert
     ("comedia", ["comedia", "impro", "stand up", "stand-up", "standup", "humor"]),
     ("deportes", ["deporte", "baloncesto", "boxeo", "pelea", "beisbol", "voleibol",
                   "futbol", "pickle", "tenis", "bsn", "lucha", "maraton", "carrera"]),
@@ -98,6 +99,9 @@ TIME_RE = re.compile(r"(\d{1,2})(?::(\d{2}))?\s*([ap])\.?\s*m\b\.?", re.I)
 PRICE_RE = re.compile(r"\$\s?(\d{1,4}(?:[.,]\d{2})?)")
 DATE_MARKERS = ("🗓", "📅")
 RECURRING_RE = re.compile(r"todos\s+los\s+(lunes|martes|miercoles|jueves|viernes|sabados?|domingos?)", re.I)
+TIME_ONLY_RE = re.compile(r"^[\W_]*\d{1,2}(?::\d{2})?\s*[ap]\.?\s*m\b", re.I)
+SECTION_HEADS = ("fechas del evento", "lugar del evento", "sobre tus boletos", "precios y secciones",
+                 "informacion del evento", "information about the event")
 RECURRING_COUNT = 8  # how many upcoming occurrences to list for weekly shows
 MAX_DATES = 30
 
@@ -274,14 +278,37 @@ def time_near(lines: list[str], i: int):
     for j in range(i + 1, min(i + 4, len(lines))):
         if DATE_RE.search(lines[j]) or RECURRING_RE.search(fold(lines[j])):
             break
-        if lines[j].startswith("⏰") or "hora" in fold(lines[j])[:8]:
+        if lines[j].startswith("⏰") or "hora" in fold(lines[j])[:8] or TIME_ONLY_RE.match(lines[j]):
             t = parse_time(lines[j])
             if t:
                 return t
     return None
 
 
+def section(lines: list[str], head: str) -> list[str]:
+    """Lines of one of palco4's fixed sections (e.g. 'FECHAS DEL EVENTO'), up to the next one."""
+    start = next((i for i, l in enumerate(lines) if fold(l).strip(" :") == head), None)
+    if start is None:
+        return []
+    out = []
+    for l in lines[start + 1:]:
+        if fold(l).strip(" :") in SECTION_HEADS or fold(l).startswith("prticket: servicio"):
+            break
+        out.append(l)
+    return out
+
+
 def extract_dates(lines: list[str], today: dt.date):
+    """Dates from palco4's 'FECHAS DEL EVENTO' section when present, else from the description."""
+    fixed = section(lines, "fechas del evento")
+    if fixed:
+        dates, recurring = _extract_dates(fixed, today)
+        if dates:
+            return dates, None
+    return _extract_dates(lines, today)
+
+
+def _extract_dates(lines: list[str], today: dt.date):
     """Returns (list of (date, time|None), recurring_label|None)."""
     marked = [i for i, l in enumerate(lines) if l.startswith(DATE_MARKERS) or any(m in l for m in DATE_MARKERS)]
     candidates = marked or list(range(len(lines)))
@@ -326,12 +353,30 @@ def extract_dates(lines: list[str], today: dt.date):
             if d:
                 found.append((d, t))
 
+    timed_days = {d for d, t in found if t is not None}
+    found = [(d, t) for d, t in found if t is not None or d not in timed_days]  # same day with and without a time
     uniq = sorted(set(found), key=lambda x: (x[0], x[1] or dt.time(0, 0)))
     return uniq, recurring
 
 
+AMOUNT_RE = re.compile(r"(?<![\d.])(\d{1,4}\.\d{2})(?![\d.])")
+
+
 def extract_prices(lines: list[str]):
-    """Lowest price in the 'Precio(s):' section, and whether IVU/fees are extra."""
+    """Lowest price, and whether IVU/fees are extra. palco4's 'Precios y Secciones' first."""
+    fixed = section(lines, "precios y secciones")
+    if fixed:
+        amounts = [float(a) for l in fixed for a in AMOUNT_RE.findall(l)]
+        amounts = [a for a in amounts if a > 0] or amounts
+        if amounts:
+            folded = fold(" ".join(fixed))
+            extra = ("+ ivu" in folded or "+ivu" in folded or "+ c.s" in folded) and "incluid" not in folded
+            return min(amounts), extra
+    return _extract_prices_from_text(lines)
+
+
+def _extract_prices_from_text(lines: list[str]):
+    """Lowest price in the 'Precio(s):' part of the description."""
     start = next((i for i, l in enumerate(lines) if re.match(r"^\W*precios?\b", fold(l))), None)
     if start is None:
         return None, False
@@ -406,6 +451,14 @@ def build_event(slug: str, page_html: str, source: Source, today: dt.date, now: 
                 status = "coming_soon"
             elif "agotado" in label or "sold out" in label:
                 status = "sold_out"
+    for link in p.links:
+        label = fold(link["text"] or link["title"]).strip()
+        if label in ("cancelado", "cancelada", "cancelled", "canceled", "evento cancelado", "suspendido"):
+            status = "cancelled"
+        elif status == "on_sale" and label in ("agotado", "sold out"):
+            status = "sold_out"
+        elif status == "on_sale" and label in ("coming soon", "proximamente"):
+            status = "coming_soon"
     status = override.get("status", status)
 
     if override.get("dates"):
@@ -562,7 +615,7 @@ def main(argv=None) -> int:
         print("  note: " + p)
     for e in events:  # one line per event, to check a run at a glance
         when = (e["next"] or e.get("ongoing") or "")[:16]
-        print(f"  {e['category']:<11} {when:<16} {e['price_label'] or '-':>7}  {e['status']:<11} {e['title']}")
+        print(f"  {e['category']:<11} {when:<16} {e['price_label'] or '-':>7}  {e['status']:<11} {e['title']}  [{e['slug']}]")
     return 0
 
 
