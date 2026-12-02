@@ -179,7 +179,8 @@ class PageParser(HTMLParser):
             self._in_h1 = True
             self._h1_buf = []
         elif tag == "a":
-            self._link = {"href": a.get("href") or "", "title": a.get("title") or "", "text": ""}
+            self._link = {"href": a.get("href") or "", "title": a.get("title") or "", "text": "",
+                          "cls": a.get("class") or ""}
         if tag == "hr":
             self._chunks.append("\n---\n")
         elif tag in BLOCK_TAGS:
@@ -471,8 +472,8 @@ def build_event(slug: str, page_html: str, source: Source, today: dt.date, now: 
         elif code == 3:
             status = "sold_out"
         elif code == 4:  # custom button text typed in the backoffice
-            btn = next((fold(l["text"] or l["title"]) for l in p.links
-                        if re.search(r"comprarEvento\?idEvento=", l["href"])), "")
+            btn = " ".join(fold(l["text"] + " " + l["title"]) for l in p.links
+                           if "buybutton" in l["cls"].lower() or "comprarEvento" in l["href"])
             if re.search(r"cancelad|cancel+ed|suspendid", btn):
                 status = "cancelled"
             elif re.search(r"agotad|sold\s*out", btn):
