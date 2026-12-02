@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T10:18:58-04:00",
+ "generated_at": "2026-12-02T10:23:36-04:00",
  "source": "https://boletos.prticket.com/events/es/frontpage",
  "categories": [
   {
@@ -88,8 +88,8 @@
    "date_count": 4,
    "recurring": null,
    "ongoing": null,
-   "price_from": null,
-   "price_label": null,
+   "price_from": 20.0,
+   "price_label": "$20",
    "fees_extra": false,
    "status": "on_sale",
    "min_age": null,
@@ -149,40 +149,6 @@
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/2439/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/santurcia",
    "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2439"
-  },
-  {
-   "slug": "amigos",
-   "id": null,
-   "title": "Los Amigos en la Montaña",
-   "venue": "Club Caribe Distillers",
-   "location": "Club Caribe Distillers",
-   "category": "otros",
-   "tags": [],
-   "dates": [
-    {
-     "start": "2026-12-06T00:00:00-04:00",
-     "has_time": false
-    },
-    {
-     "start": "2026-12-06T10:00:00-04:00",
-     "has_time": true
-    }
-   ],
-   "next": "2026-12-06T00:00:00-04:00",
-   "date_count": 2,
-   "recurring": null,
-   "ongoing": null,
-   "price_from": 25.0,
-   "price_label": "$25",
-   "fees_extra": true,
-   "status": "on_sale",
-   "min_age": null,
-   "featured": false,
-   "badge": null,
-   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/625/2493/m_poster.jpg",
-   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/625/2493/m_banner.jpg",
-   "url": "https://boletos.prticket.com/events/es/amigos",
-   "buy_url": "https://boletos.prticket.com/events/es/amigos"
   },
   {
    "slug": "concierto-tuna",
@@ -258,49 +224,17 @@
    ],
    "dates": [
     {
-     "start": "2026-12-07T00:00:00-04:00",
-     "has_time": false
-    },
-    {
      "start": "2026-12-07T20:00:00-04:00",
      "has_time": true
     },
     {
-     "start": "2026-12-14T00:00:00-04:00",
-     "has_time": false
-    },
-    {
      "start": "2026-12-14T20:00:00-04:00",
      "has_time": true
-    },
-    {
-     "start": "2026-12-21T00:00:00-04:00",
-     "has_time": false
-    },
-    {
-     "start": "2026-12-28T00:00:00-04:00",
-     "has_time": false
-    },
-    {
-     "start": "2027-01-04T00:00:00-04:00",
-     "has_time": false
-    },
-    {
-     "start": "2027-01-11T00:00:00-04:00",
-     "has_time": false
-    },
-    {
-     "start": "2027-01-18T00:00:00-04:00",
-     "has_time": false
-    },
-    {
-     "start": "2027-01-25T00:00:00-04:00",
-     "has_time": false
     }
    ],
-   "next": "2026-12-07T00:00:00-04:00",
-   "date_count": null,
-   "recurring": "Todos los lunes",
+   "next": "2026-12-07T20:00:00-04:00",
+   "date_count": 4,
+   "recurring": null,
    "ongoing": null,
    "price_from": 18.0,
    "price_label": "$18",
@@ -614,16 +548,12 @@
    "tags": [],
    "dates": [
     {
-     "start": "2026-12-23T00:00:00-04:00",
-     "has_time": false
-    },
-    {
      "start": "2026-12-23T18:00:00-04:00",
      "has_time": true
     }
    ],
-   "next": "2026-12-23T00:00:00-04:00",
-   "date_count": 2,
+   "next": "2026-12-23T18:00:00-04:00",
+   "date_count": 1,
    "recurring": null,
    "ongoing": null,
    "price_from": 20.0,
@@ -716,7 +646,7 @@
    "title": "Bubbles 2027 - New Year's Eve Party",
    "venue": "Club Brava",
    "location": "Club Brava",
-   "category": "otros",
+   "category": "conciertos",
    "tags": [],
    "dates": [
     {
@@ -734,7 +664,7 @@
    "status": "on_sale",
    "min_age": null,
    "featured": false,
-   "badge": null,
+   "badge": "Fin de año",
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/50/2231/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/50/2231/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/bubbles2027",
@@ -756,16 +686,12 @@
      "has_time": true
     },
     {
-     "start": "2027-01-10T00:00:00-04:00",
-     "has_time": false
-    },
-    {
      "start": "2027-01-10T21:00:00-04:00",
      "has_time": true
     }
    ],
    "next": "2027-01-09T09:00:00-04:00",
-   "date_count": 3,
+   "date_count": 2,
    "recurring": null,
    "ongoing": null,
    "price_from": 25.0,
@@ -850,7 +776,7 @@
    "title": "Trolls Jr The Musical",
    "venue": "Teatro Tapia, Viejo San Juan",
    "location": "Teatro Tapia, Viejo San Juan",
-   "category": "conciertos",
+   "category": "teatro",
    "tags": [],
    "dates": [
     {
@@ -869,10 +795,10 @@
    "price_from": 20.0,
    "price_label": "$20",
    "fees_extra": true,
-   "status": "on_sale",
+   "status": "coming_soon",
    "min_age": null,
    "featured": false,
-   "badge": null,
+   "badge": "Musical",
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/36/2510/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/36/2510/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/trolls",
@@ -997,16 +923,12 @@
    "tags": [],
    "dates": [
     {
-     "start": "2027-02-27T00:00:00-04:00",
-     "has_time": false
-    },
-    {
      "start": "2027-02-27T10:00:00-04:00",
      "has_time": true
     }
    ],
-   "next": "2027-02-27T00:00:00-04:00",
-   "date_count": 3,
+   "next": "2027-02-27T10:00:00-04:00",
+   "date_count": 1,
    "recurring": null,
    "ongoing": null,
    "price_from": 10.0,
@@ -1042,7 +964,7 @@
    "price_from": 12.0,
    "price_label": "$12",
    "fees_extra": true,
-   "status": "on_sale",
+   "status": "coming_soon",
    "min_age": null,
    "featured": false,
    "badge": null,
@@ -1133,7 +1055,7 @@
    "ongoing": null,
    "price_from": 8.0,
    "price_label": "$8",
-   "fees_extra": true,
+   "fees_extra": false,
    "status": "on_sale",
    "min_age": null,
    "featured": false,
