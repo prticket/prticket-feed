@@ -1,0 +1,64 @@
+# Refreshes events.json every hour from boletos.prticket.com and commits it.
+# The PRticket front page reads it from:
+#   https://raw.githubusercontent.com/prticket/prticket-feed/main/events.json
+name: Update events feed
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # every hour at :17 (UTC)
+  workflow_dispatch: {}    # "Run workflow" button (Actions tab) for a manual refresh
+  push:                    # also run right away when the reader or its settings change
+    branches: [main]
+    paths:
+      - "feed/build_events.py"
+      - "feed/overrides.json"
+      - ".github/workflows/update-events.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-events
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build events.json
+        id: build
+        run: |
+          set +e
+          python3 feed/build_events.py --out events.json > feed/last-run.log 2>&1
+          code=$?
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          cat feed/last-run.log
+
+      - name: Commit if something changed
+        run: |
+          code="${{ steps.build.outputs.code }}"
+          if [ "$code" = "0" ] && git diff --quiet -- events.json 2>/dev/null && git ls-files --error-unmatch events.json >/dev/null 2>&1; then
+            echo "No changes."
+            git checkout -- feed/last-run.log 2>/dev/null || rm -f feed/last-run.log
+            exit 0
+          fi
+          git config user.name "prticket-feed-bot"
+          git config user.email "feed-bot@users.noreply.github.com"
+          [ -f events.json ] && git add events.json
+          git add feed/last-run.log
+          git diff --cached --quiet && { echo "Nothing new to commit."; exit 0; }
+          git commit -m "Update events feed"
+          git push
+
+      - name: Report a failed run
+        if: steps.build.outputs.code != '0'
+        run: |
+          echo "The reader could not build the feed; the last good events.json was kept. See feed/last-run.log."
+          exit 1
