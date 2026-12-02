@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T10:52:12-04:00",
+ "generated_at": "2026-12-02T11:28:56-04:00",
  "source": "https://boletos.prticket.com/events/es/frontpage",
  "categories": [
   {
@@ -1254,6 +1254,38 @@
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/26/355/1307/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/la-marquesa3",
    "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=1307"
+  }
+ ],
+ "cancelled": [
+  {
+   "slug": "amigos",
+   "id": null,
+   "title": "Los Amigos en la Montaña",
+   "venue": "Club Caribe Distillers",
+   "location": "Club Caribe Distillers",
+   "category": "conciertos",
+   "tags": [],
+   "dates": [
+    {
+     "start": "2026-12-06T10:00:00-04:00",
+     "has_time": true
+    }
+   ],
+   "next": "2026-12-06T10:00:00-04:00",
+   "date_count": 1,
+   "recurring": null,
+   "ongoing": null,
+   "price_from": 25.0,
+   "price_label": "$25",
+   "fees_extra": true,
+   "status": "cancelled",
+   "min_age": null,
+   "featured": false,
+   "badge": null,
+   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/625/2493/m_poster.jpg",
+   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/625/2493/m_banner.jpg",
+   "url": "https://boletos.prticket.com/events/es/amigos",
+   "buy_url": "https://boletos.prticket.com/events/es/amigos"
   }
  ]
 }

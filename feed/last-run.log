@@ -1,5 +1,5 @@
 Wrote 37 events to events.json (38 links on the front page)
-  note: amigos: marked Cancelado on palco4, left out
+  note: amigos: marked Cancelado on palco4, listed as cancelled
   conciertos  2026-12-03T19:00     $15  on_sale     Encuentro Internacional de Tunas  [encuentro-tunas]
   comedia     2026-12-04T20:00     $20  on_sale     Los Más Buscados  [losmasbuscados]
   teatro      2026-12-04T20:00     $25  on_sale     Santurcia  [santurcia]
@@ -37,3 +37,4 @@ Wrote 37 events to events.json (38 links on the front page)
   comedia     Streaming · acce     $22  on_sale     Gianluca Perotti: El Guaynabito de Corozal  [guaynabito-corozal]
   familia     Miércoles a domi      $8  on_sale     Parque Forestal La Marquesa  [entrada]
   familia     Reservaciones ha       -  on_sale     Salón de Actividades  [la-marquesa3]
+  conciertos  2026-12-06T10:00     $25  cancelled   Los Amigos en la Montaña  [amigos]
