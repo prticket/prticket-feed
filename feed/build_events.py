@@ -537,6 +537,7 @@ def build_event(slug: str, page_html: str, source: Source, today: dt.date, now: 
         "status": status,
         "min_age": min_age,
         "featured": featured,
+        "kids": bool(override.get("kids", category == "familia")),
         "badge": override.get("badge"),
         "image": image or None,
         "banner": override.get("banner", banner) or None,

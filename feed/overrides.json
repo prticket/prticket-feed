@@ -1,5 +1,5 @@
 {
- "_help": "Per-event fixes, keyed by the event's URL slug (boletos.prticket.com/events/es/<slug>). Fields: category (conciertos | teatro | deportes | festivales | comedia | gastronomia | familia | otros), featured (true = more likely in the 'No te lo pierdas' panel), hidden (true = leave off the front page), badge (short label on the card), title, location, banner, status (on_sale | coming_soon | sold_out), price_from (number; 0 shows 'Gratis'), dates (list of 'YYYY-MM-DDTHH:MM' when the page text can't be read), recurring_label, ongoing (label for listings with no single date, e.g. park entry, streaming or season passes; they show after dated events), include (true = add an event that isn't linked from the palco4 front page). Entries for events that are no longer listed are simply ignored. Best long-term fix: tag each event with its category in the palco4 backoffice so no override is needed.",
+ "_help": "Per-event fixes, keyed by the event's URL slug (boletos.prticket.com/events/es/<slug>). Fields: category (conciertos | teatro | deportes | festivales | comedia | gastronomia | familia | otros), featured (true = more likely in the 'No te lo pierdas' panel), kids (true = also listed under 'Para niños'; Familia events always are), hidden (true = leave off the front page), badge (short label on the card), title, location, banner, status (on_sale | coming_soon | sold_out), price_from (number; 0 shows 'Gratis'), dates (list of 'YYYY-MM-DDTHH:MM' when the page text can't be read), recurring_label, ongoing (label for listings with no single date, e.g. park entry, streaming or season passes; they show after dated events), include (true = add an event that isn't linked from the palco4 front page). Entries for events that are no longer listed are simply ignored. Best long-term fix: tag each event with its category in the palco4 backoffice so no override is needed.",
 
  "encuentro-tunas":          {"category": "conciertos"},
  "concierto-tuna":           {"category": "conciertos", "title": "Concierto Generacional: 65 Aniversario Tuna UPR"},
@@ -15,7 +15,7 @@
 
  "rocky-horror":             {"category": "teatro"},
  "musicos-ambulantes":       {"category": "teatro", "badge": "Musical"},
- "trolls":                   {"category": "teatro", "badge": "Musical"},
+ "trolls":                   {"category": "teatro", "badge": "Musical", "kids": true},
  "primavera":                {"category": "teatro", "price_from": 0},
  "quien-mato-a-rene":        {"category": "teatro", "title": "Reynold Alexander: ¿Quién mató a René Monclova?", "location": "Teatro Yagüez, Mayagüez · Teatro Tapia, San Juan"},
  "santurcia":                {"category": "teatro", "recurring_label": "Vie y sáb", "dates": ["2026-12-04T20:00", "2026-12-05T20:00", "2026-12-11T20:00", "2026-12-12T20:00", "2026-12-18T20:00", "2026-12-19T20:00"]},
