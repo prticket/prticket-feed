@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T18:05:15-04:00",
+ "generated_at": "2026-12-09T15:41:46-04:00",
  "source": "https://boletos.prticket.com/events/es/frontpage",
  "categories": [
   {
@@ -36,279 +36,6 @@
   }
  ],
  "events": [
-  {
-   "slug": "encuentro-tunas",
-   "id": "2490",
-   "title": "Encuentro Internacional de Tunas",
-   "venue": "Teatro de la Universidad de Puerto Rico",
-   "location": "Teatro de la Universidad de Puerto Rico",
-   "category": "conciertos",
-   "tags": [],
-   "dates": [
-    {
-     "start": "2026-12-03T19:00:00-04:00",
-     "has_time": true
-    }
-   ],
-   "next": "2026-12-03T19:00:00-04:00",
-   "date_count": 1,
-   "recurring": null,
-   "ongoing": null,
-   "price_from": 15.0,
-   "price_label": "$15",
-   "fees_extra": true,
-   "status": "on_sale",
-   "min_age": null,
-   "featured": false,
-   "kids": false,
-   "badge": null,
-   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/55/2490/m_poster.jpg",
-   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/55/2490/m_banner.jpg",
-   "url": "https://boletos.prticket.com/events/es/encuentro-tunas",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2490"
-  },
-  {
-   "slug": "losmasbuscados",
-   "id": "2469",
-   "title": "Los Más Buscados",
-   "venue": "MULTIPLE LOCATION",
-   "location": "MULTIPLE LOCATION",
-   "category": "comedia",
-   "tags": [],
-   "dates": [
-    {
-     "start": "2026-12-04T20:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2026-12-05T20:00:00-04:00",
-     "has_time": true
-    }
-   ],
-   "next": "2026-12-04T20:00:00-04:00",
-   "date_count": 4,
-   "recurring": null,
-   "ongoing": null,
-   "price_from": 20.0,
-   "price_label": "$20",
-   "fees_extra": false,
-   "status": "on_sale",
-   "min_age": null,
-   "featured": false,
-   "kids": false,
-   "badge": null,
-   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/176/2469/m_poster.jpg",
-   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/176/2469/m_banner.jpg",
-   "url": "https://boletos.prticket.com/events/es/losmasbuscados",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2469"
-  },
-  {
-   "slug": "santurcia",
-   "id": "2439",
-   "title": "Santurcia",
-   "venue": "Café Teatro El Shorty",
-   "location": "Café Teatro El Shorty",
-   "category": "teatro",
-   "tags": [],
-   "dates": [
-    {
-     "start": "2026-12-04T20:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2026-12-05T20:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2026-12-11T20:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2026-12-12T20:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2026-12-18T20:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2026-12-19T20:00:00-04:00",
-     "has_time": true
-    }
-   ],
-   "next": "2026-12-04T20:00:00-04:00",
-   "date_count": null,
-   "recurring": "Vie y sáb",
-   "ongoing": null,
-   "price_from": 25.0,
-   "price_label": "$25",
-   "fees_extra": true,
-   "status": "on_sale",
-   "min_age": null,
-   "featured": false,
-   "kids": false,
-   "badge": null,
-   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/2439/m_poster.jpg",
-   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/2439/m_banner.jpg",
-   "url": "https://boletos.prticket.com/events/es/santurcia",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2439"
-  },
-  {
-   "slug": "concierto-tuna",
-   "id": "2491",
-   "title": "Concierto Generacional: 65 Aniversario Tuna UPR",
-   "venue": "Teatro de la Universidad de Puerto Rico",
-   "location": "Teatro de la Universidad de Puerto Rico",
-   "category": "conciertos",
-   "tags": [],
-   "dates": [
-    {
-     "start": "2026-12-06T16:00:00-04:00",
-     "has_time": true
-    }
-   ],
-   "next": "2026-12-06T16:00:00-04:00",
-   "date_count": 1,
-   "recurring": null,
-   "ongoing": null,
-   "price_from": 20.0,
-   "price_label": "$20",
-   "fees_extra": true,
-   "status": "on_sale",
-   "min_age": null,
-   "featured": false,
-   "kids": false,
-   "badge": null,
-   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/55/2491/m_poster.jpg",
-   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/55/2491/m_banner.jpg",
-   "url": "https://boletos.prticket.com/events/es/concierto-tuna",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2491"
-  },
-  {
-   "slug": "changos26",
-   "id": "2475",
-   "title": "Los Changos de Naranjito - Temporada 2026",
-   "venue": "Complejo Deportivo Gelito Ortega",
-   "location": "Complejo Deportivo Gelito Ortega",
-   "category": "deportes",
-   "tags": [],
-   "dates": [
-    {
-     "start": "2026-12-06T18:00:00-04:00",
-     "has_time": true
-    }
-   ],
-   "next": "2026-12-06T18:00:00-04:00",
-   "date_count": 4,
-   "recurring": null,
-   "ongoing": null,
-   "price_from": 10.0,
-   "price_label": "$10",
-   "fees_extra": false,
-   "status": "on_sale",
-   "min_age": null,
-   "featured": false,
-   "kids": false,
-   "badge": "BSN",
-   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/62/2475/m_poster.jpg",
-   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/62/2475/m_banner.jpg",
-   "url": "https://boletos.prticket.com/events/es/changos26",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2475"
-  },
-  {
-   "slug": "nochesdeimpro",
-   "id": "190",
-   "title": "Noches de Impro",
-   "venue": "Café Teatro El Shorty",
-   "location": "Café Teatro El Shorty",
-   "category": "comedia",
-   "tags": [
-    "El Shorty",
-    "Teatro",
-    "Comedia"
-   ],
-   "dates": [
-    {
-     "start": "2026-12-07T20:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2026-12-14T20:00:00-04:00",
-     "has_time": true
-    }
-   ],
-   "next": "2026-12-07T20:00:00-04:00",
-   "date_count": 4,
-   "recurring": null,
-   "ongoing": null,
-   "price_from": 18.0,
-   "price_label": "$18",
-   "fees_extra": true,
-   "status": "on_sale",
-   "min_age": 18,
-   "featured": false,
-   "kids": false,
-   "badge": null,
-   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/190/m_poster.jpg",
-   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/190/m_banner.jpg",
-   "url": "https://boletos.prticket.com/events/es/nochesdeimpro",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=190"
-  },
-  {
-   "slug": "cangrejeros26",
-   "id": "289",
-   "title": "Cangrejeros de Santurce 2026",
-   "venue": "Estadio Hiram Bithorn, San Juan",
-   "location": "Estadio Hiram Bithorn, San Juan",
-   "category": "deportes",
-   "tags": [
-    "Recommended",
-    "Recomendados",
-    "Deportes"
-   ],
-   "dates": [
-    {
-     "start": "2026-12-08T19:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2026-12-19T19:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2026-12-23T19:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2026-12-26T19:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2026-12-28T19:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2026-12-29T19:00:00-04:00",
-     "has_time": true
-    }
-   ],
-   "next": "2026-12-08T19:00:00-04:00",
-   "date_count": 16,
-   "recurring": null,
-   "ongoing": null,
-   "price_from": 12.0,
-   "price_label": "$12",
-   "fees_extra": false,
-   "status": "on_sale",
-   "min_age": null,
-   "featured": true,
-   "kids": false,
-   "badge": "Béisbol",
-   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/42/289/m_poster.jpg",
-   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/42/289/m_banner.jpg",
-   "url": "https://boletos.prticket.com/events/es/cangrejeros26",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=289"
-  },
   {
    "slug": "jump",
    "id": "2507",
@@ -421,6 +148,49 @@
    "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2500"
   },
   {
+   "slug": "santurcia",
+   "id": "2439",
+   "title": "Santurcia",
+   "venue": "Café Teatro El Shorty",
+   "location": "Café Teatro El Shorty",
+   "category": "teatro",
+   "tags": [],
+   "dates": [
+    {
+     "start": "2026-12-11T20:00:00-04:00",
+     "has_time": true
+    },
+    {
+     "start": "2026-12-12T20:00:00-04:00",
+     "has_time": true
+    },
+    {
+     "start": "2026-12-18T20:00:00-04:00",
+     "has_time": true
+    },
+    {
+     "start": "2026-12-19T20:00:00-04:00",
+     "has_time": true
+    }
+   ],
+   "next": "2026-12-11T20:00:00-04:00",
+   "date_count": null,
+   "recurring": "Vie y sáb",
+   "ongoing": null,
+   "price_from": 25.0,
+   "price_label": "$25",
+   "fees_extra": true,
+   "status": "on_sale",
+   "min_age": null,
+   "featured": false,
+   "kids": false,
+   "badge": null,
+   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/2439/m_poster.jpg",
+   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/2439/m_banner.jpg",
+   "url": "https://boletos.prticket.com/events/es/santurcia",
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2439"
+  },
+  {
    "slug": "supernatural",
    "id": "2483",
    "title": "Supernatural",
@@ -458,6 +228,76 @@
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/494/2483/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/supernatural",
    "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2483"
+  },
+  {
+   "slug": "nochesdeimpro",
+   "id": "190",
+   "title": "Noches de Impro",
+   "venue": "Café Teatro El Shorty",
+   "location": "Café Teatro El Shorty",
+   "category": "comedia",
+   "tags": [
+    "Teatro",
+    "Comedia",
+    "El Shorty"
+   ],
+   "dates": [
+    {
+     "start": "2026-12-14T20:00:00-04:00",
+     "has_time": true
+    }
+   ],
+   "next": "2026-12-14T20:00:00-04:00",
+   "date_count": 4,
+   "recurring": null,
+   "ongoing": null,
+   "price_from": 18.0,
+   "price_label": "$18",
+   "fees_extra": true,
+   "status": "on_sale",
+   "min_age": 18,
+   "featured": false,
+   "kids": false,
+   "badge": null,
+   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/190/m_poster.jpg",
+   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/190/m_banner.jpg",
+   "url": "https://boletos.prticket.com/events/es/nochesdeimpro",
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=190"
+  },
+  {
+   "slug": "lunayvecky",
+   "id": "2529",
+   "title": "Luna y Vecky - Desconcierto",
+   "venue": "Café Teatro El Shorty",
+   "location": "Café Teatro El Shorty",
+   "category": "conciertos",
+   "tags": [],
+   "dates": [
+    {
+     "start": "2026-12-15T00:00:00-04:00",
+     "has_time": false
+    },
+    {
+     "start": "2027-01-28T00:00:00-04:00",
+     "has_time": false
+    }
+   ],
+   "next": "2026-12-15T00:00:00-04:00",
+   "date_count": 2,
+   "recurring": null,
+   "ongoing": null,
+   "price_from": 20.0,
+   "price_label": "$20",
+   "fees_extra": true,
+   "status": "on_sale",
+   "min_age": null,
+   "featured": false,
+   "kids": false,
+   "badge": null,
+   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/2529/m_poster.jpg",
+   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/2529/m_banner.jpg",
+   "url": "https://boletos.prticket.com/events/es/lunayvecky",
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2529"
   },
   {
    "slug": "hazme-cafe",
@@ -551,6 +391,57 @@
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2503/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/entrelazos-concierto",
    "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2503"
+  },
+  {
+   "slug": "cangrejeros26",
+   "id": "289",
+   "title": "Cangrejeros de Santurce 2026",
+   "venue": "Estadio Hiram Bithorn, San Juan",
+   "location": "Estadio Hiram Bithorn, San Juan",
+   "category": "deportes",
+   "tags": [
+    "Deportes",
+    "Recomendados",
+    "Recommended"
+   ],
+   "dates": [
+    {
+     "start": "2026-12-19T19:00:00-04:00",
+     "has_time": true
+    },
+    {
+     "start": "2026-12-23T19:00:00-04:00",
+     "has_time": true
+    },
+    {
+     "start": "2026-12-26T19:00:00-04:00",
+     "has_time": true
+    },
+    {
+     "start": "2026-12-28T19:00:00-04:00",
+     "has_time": true
+    },
+    {
+     "start": "2026-12-29T19:00:00-04:00",
+     "has_time": true
+    }
+   ],
+   "next": "2026-12-19T19:00:00-04:00",
+   "date_count": 16,
+   "recurring": null,
+   "ongoing": null,
+   "price_from": 12.0,
+   "price_label": "$12",
+   "fees_extra": false,
+   "status": "on_sale",
+   "min_age": null,
+   "featured": true,
+   "kids": false,
+   "badge": "Béisbol",
+   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/42/289/m_poster.jpg",
+   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/42/289/m_banner.jpg",
+   "url": "https://boletos.prticket.com/events/es/cangrejeros26",
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=289"
   },
   {
    "slug": "perreo",
@@ -687,6 +578,37 @@
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/50/2231/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/bubbles2027",
    "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2231"
+  },
+  {
+   "slug": "tradicionalbailedelavisperadereyes",
+   "id": null,
+   "title": "Tradicional Baile de la Víspera de Reyes",
+   "venue": "Sheraton Puerto Rico Hotel & Casino",
+   "location": "Sheraton Puerto Rico Hotel & Casino",
+   "category": "otros",
+   "tags": [],
+   "dates": [
+    {
+     "start": "2027-01-05T19:30:00-04:00",
+     "has_time": true
+    }
+   ],
+   "next": "2027-01-05T19:30:00-04:00",
+   "date_count": 1,
+   "recurring": null,
+   "ongoing": null,
+   "price_from": 30.0,
+   "price_label": "$30",
+   "fees_extra": true,
+   "status": "coming_soon",
+   "min_age": 18,
+   "featured": false,
+   "kids": false,
+   "badge": null,
+   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/49/2244/m_poster.jpg",
+   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/49/2244/m_banner.jpg",
+   "url": "https://boletos.prticket.com/events/es/tradicionalbailedelavisperadereyes",
+   "buy_url": "https://boletos.prticket.com/events/es/tradicionalbailedelavisperadereyes"
   },
   {
    "slug": "puertoricosekaijucon",
@@ -970,6 +892,37 @@
    "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2277"
   },
   {
+   "slug": "itf-morovis",
+   "id": null,
+   "title": "iTF es la Pelea - Morovis.",
+   "venue": "Coliseo José Pepe Huyke",
+   "location": "Coliseo José Pepe Huyke",
+   "category": "deportes",
+   "tags": [],
+   "dates": [
+    {
+     "start": "2027-03-06T17:00:00-04:00",
+     "has_time": true
+    }
+   ],
+   "next": "2027-03-06T17:00:00-04:00",
+   "date_count": 1,
+   "recurring": null,
+   "ongoing": null,
+   "price_from": 15.0,
+   "price_label": "$15",
+   "fees_extra": true,
+   "status": "coming_soon",
+   "min_age": null,
+   "featured": false,
+   "kids": false,
+   "badge": null,
+   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/637/2528/m_poster.jpg",
+   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/637/2528/m_banner.jpg",
+   "url": "https://boletos.prticket.com/events/es/itf-morovis",
+   "buy_url": "https://boletos.prticket.com/events/es/itf-morovis"
+  },
+  {
    "slug": "vegan-paradise",
    "id": null,
    "title": "Vegan Paradise Fest",
@@ -979,11 +932,11 @@
    "tags": [],
    "dates": [
     {
-     "start": "2027-03-07T10:00:00-04:00",
-     "has_time": true
+     "start": "2027-03-07T00:00:00-04:00",
+     "has_time": false
     }
    ],
-   "next": "2027-03-07T10:00:00-04:00",
+   "next": "2027-03-07T00:00:00-04:00",
    "date_count": 1,
    "recurring": null,
    "ongoing": null,
@@ -1293,37 +1246,5 @@
    "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=1307"
   }
  ],
- "cancelled": [
-  {
-   "slug": "amigos",
-   "id": null,
-   "title": "Los Amigos en la Montaña",
-   "venue": "Club Caribe Distillers",
-   "location": "Club Caribe Distillers",
-   "category": "conciertos",
-   "tags": [],
-   "dates": [
-    {
-     "start": "2026-12-06T10:00:00-04:00",
-     "has_time": true
-    }
-   ],
-   "next": "2026-12-06T10:00:00-04:00",
-   "date_count": 1,
-   "recurring": null,
-   "ongoing": null,
-   "price_from": 25.0,
-   "price_label": "$25",
-   "fees_extra": true,
-   "status": "cancelled",
-   "min_age": null,
-   "featured": false,
-   "kids": false,
-   "badge": null,
-   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/625/2493/m_poster.jpg",
-   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/625/2493/m_banner.jpg",
-   "url": "https://boletos.prticket.com/events/es/amigos",
-   "buy_url": "https://boletos.prticket.com/events/es/amigos"
-  }
- ]
+ "cancelled": []
 }
