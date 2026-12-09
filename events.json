@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T15:41:46-04:00",
+ "generated_at": "2026-12-09T15:44:18-04:00",
  "source": "https://boletos.prticket.com/events/es/frontpage",
  "categories": [
   {
@@ -585,7 +585,7 @@
    "title": "Tradicional Baile de la Víspera de Reyes",
    "venue": "Sheraton Puerto Rico Hotel & Casino",
    "location": "Sheraton Puerto Rico Hotel & Casino",
-   "category": "otros",
+   "category": "conciertos",
    "tags": [],
    "dates": [
     {
@@ -604,7 +604,7 @@
    "min_age": 18,
    "featured": false,
    "kids": false,
-   "badge": null,
+   "badge": "Reyes",
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/49/2244/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/49/2244/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/tradicionalbailedelavisperadereyes",
