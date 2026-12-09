@@ -34,6 +34,7 @@ import tempfile
 import time
 import unicodedata
 import urllib.error
+import urllib.parse
 import urllib.request
 from html.parser import HTMLParser
 from pathlib import Path
@@ -144,6 +145,16 @@ class Source:
                 time.sleep(2 * (attempt + 1))
         raise RuntimeError(f"could not fetch {url}: {last_err}")
 
+    def get_url(self, url: str) -> str:
+        """Any other file on the site (absolute or relative to the front page)."""
+        if self.dir:
+            name = url.rstrip("/").split("/")[-1].split("?")[0]
+            return (self.dir / name).read_text(encoding="utf-8")
+        url = urllib.parse.urljoin(self.page_url("frontpage"), url)
+        req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept-Language": "es-PR,es;q=0.9"})
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            return resp.read().decode(resp.headers.get_content_charset() or "utf-8", "replace")
+
 
 # --------------------------------------------------------------------------
 # HTML parsing
@@ -241,6 +252,30 @@ def event_slugs(frontpage_html: str) -> list[str]:
         seen.add(slug)
         out.append(slug)
     return out
+
+
+def slugs_from_search_data(front_html: str, source) -> list[str]:
+    """Backup list of events: palco4's 'EventsInformationForSearchEngine' data file, linked from every page."""
+    m = re.search(r'src=["\']([^"\']*EventsInformationForSearchEngine[^"\']*)', front_html)
+    if not m:
+        return []
+    text = source.get_url(html.unescape(m.group(1)))
+    data = json.loads(text[text.index("{"): text.rindex("}") + 1])
+    out = []
+    for e in data.get("events", []):
+        slug = str(e.get("urlF") or "").strip("/")
+        if re.fullmatch(r"[A-Za-z0-9_\-]+", slug) and slug not in NON_EVENT_SLUGS and slug not in out:
+            out.append(slug)
+    return out
+
+
+def describe_page(front_html: str) -> str:
+    """One line about what the front page looked like, for the log when no events are found."""
+    title = re.search(r"<title[^>]*>(.*?)</title>", front_html, re.S | re.I)
+    hrefs = re.findall(r'href=["\']([^"\']*events[^"\']*)["\']', front_html)[:5]
+    flags = [w for w in ("cf-challenge", "Just a moment", "captcha", "Access denied", "Attention Required") if w.lower() in front_html.lower()]
+    return (f"{len(front_html)} chars, title={title.group(1).strip()[:80] if title else None!r}, "
+            f"'/events/' x{front_html.count('/events/')}, sample hrefs={hrefs}, blocked-page markers={flags}")
 
 
 # --------------------------------------------------------------------------
@@ -593,6 +628,13 @@ def main(argv=None) -> int:
         return 1
 
     slugs = event_slugs(front)
+    if not slugs:
+        print("Front page had no event links: " + describe_page(front))
+        try:
+            slugs = slugs_from_search_data(front, source)
+            print(f"Using palco4's search-engine event list instead: {len(slugs)} events")
+        except Exception as err:  # noqa: BLE001
+            print(f"Backup event list failed too: {err}")
     slugs += [s for s, o in overrides.items() if o.get("include") and s not in slugs]
     if not slugs:
         print("ERROR: no event links found on the front page. events.json left unchanged.", file=sys.stderr)
