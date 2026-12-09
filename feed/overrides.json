@@ -6,6 +6,7 @@
  "entrelazos-concierto":     {"category": "conciertos"},
  "perreo":                   {"category": "conciertos", "title": "Maximilian: Perreo Sunset · Xmas White Party"},
  "bailabledenavidad":        {"category": "conciertos", "badge": "Navidad"},
+ "tradicionalbailedelavisperadereyes": {"category": "conciertos", "badge": "Reyes"},
  "gomba-aniversario":        {"category": "conciertos", "title": "Gomba Jahbari: 30 Aniversario"},
  "rickycolonesencia":        {"category": "conciertos"},
  "nacionaldelbailador":      {"category": "conciertos"},
