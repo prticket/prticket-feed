@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T15:44:18-04:00",
+ "generated_at": "2026-12-10T23:30:06-04:00",
  "source": "https://boletos.prticket.com/events/es/frontpage",
  "categories": [
   {
@@ -46,10 +46,6 @@
    "tags": [],
    "dates": [
     {
-     "start": "2026-12-10T16:00:00-04:00",
-     "has_time": true
-    },
-    {
      "start": "2026-12-11T16:00:00-04:00",
      "has_time": true
     },
@@ -58,7 +54,7 @@
      "has_time": true
     }
    ],
-   "next": "2026-12-10T16:00:00-04:00",
+   "next": "2026-12-11T16:00:00-04:00",
    "date_count": 3,
    "recurring": null,
    "ongoing": null,
@@ -230,6 +226,37 @@
    "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2483"
   },
   {
+   "slug": "changos26",
+   "id": "2475",
+   "title": "Los Changos de Naranjito - Temporada 2026",
+   "venue": "Complejo Deportivo Gelito Ortega",
+   "location": "Complejo Deportivo Gelito Ortega",
+   "category": "deportes",
+   "tags": [],
+   "dates": [
+    {
+     "start": "2026-12-13T19:00:00-04:00",
+     "has_time": true
+    }
+   ],
+   "next": "2026-12-13T19:00:00-04:00",
+   "date_count": 1,
+   "recurring": null,
+   "ongoing": null,
+   "price_from": 10.0,
+   "price_label": "$10",
+   "fees_extra": false,
+   "status": "on_sale",
+   "min_age": null,
+   "featured": false,
+   "kids": false,
+   "badge": "BSN",
+   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/62/2475/m_poster.jpg",
+   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/62/2475/m_banner.jpg",
+   "url": "https://boletos.prticket.com/events/es/changos26",
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2475"
+  },
+  {
    "slug": "nochesdeimpro",
    "id": "190",
    "title": "Noches de Impro",
@@ -360,6 +387,37 @@
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2498/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/musicos-ambulantes",
    "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2498"
+  },
+  {
+   "slug": "mauro",
+   "id": "2531",
+   "title": "Mauro Live Session",
+   "venue": "Abracadabra Counter Cafe",
+   "location": "Abracadabra Counter Cafe",
+   "category": "conciertos",
+   "tags": [],
+   "dates": [
+    {
+     "start": "2026-12-17T20:00:00-04:00",
+     "has_time": true
+    }
+   ],
+   "next": "2026-12-17T20:00:00-04:00",
+   "date_count": 1,
+   "recurring": null,
+   "ongoing": null,
+   "price_from": 15.0,
+   "price_label": "$15",
+   "fees_extra": true,
+   "status": "on_sale",
+   "min_age": null,
+   "featured": false,
+   "kids": false,
+   "badge": null,
+   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2531/m_poster.jpg",
+   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2531/m_banner.jpg",
+   "url": "https://boletos.prticket.com/events/es/mauro",
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2531"
   },
   {
    "slug": "entrelazos-concierto",
@@ -714,6 +772,39 @@
    "buy_url": "https://boletos.prticket.com/events/es/primavera"
   },
   {
+   "slug": "dragacadabra",
+   "id": null,
+   "title": "DRAGACADABRA :POPSTARS",
+   "venue": "Abracadabra Counter Cafe",
+   "location": "Abracadabra Counter Cafe",
+   "category": "otros",
+   "tags": [
+    "Abracadabra"
+   ],
+   "dates": [
+    {
+     "start": "2027-01-23T20:00:00-04:00",
+     "has_time": true
+    }
+   ],
+   "next": "2027-01-23T20:00:00-04:00",
+   "date_count": 1,
+   "recurring": null,
+   "ongoing": null,
+   "price_from": 12.0,
+   "price_label": "$12",
+   "fees_extra": true,
+   "status": "coming_soon",
+   "min_age": null,
+   "featured": false,
+   "kids": false,
+   "badge": null,
+   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2122/m_poster.jpg",
+   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2122/m_banner.jpg",
+   "url": "https://boletos.prticket.com/events/es/dragacadabra",
+   "buy_url": "https://boletos.prticket.com/events/es/dragacadabra"
+  },
+  {
    "slug": "trolls",
    "id": "2510",
    "title": "Trolls Jr The Musical",
@@ -924,7 +1015,7 @@
   },
   {
    "slug": "vegan-paradise",
-   "id": null,
+   "id": "2506",
    "title": "Vegan Paradise Fest",
    "venue": "Centro de Convenciones P.R.",
    "location": "Centro de Convenciones P.R.",
@@ -932,18 +1023,18 @@
    "tags": [],
    "dates": [
     {
-     "start": "2027-03-07T00:00:00-04:00",
-     "has_time": false
+     "start": "2027-03-07T10:00:00-04:00",
+     "has_time": true
     }
    ],
-   "next": "2027-03-07T00:00:00-04:00",
+   "next": "2027-03-07T10:00:00-04:00",
    "date_count": 1,
    "recurring": null,
    "ongoing": null,
    "price_from": 12.0,
    "price_label": "$12",
    "fees_extra": true,
-   "status": "coming_soon",
+   "status": "on_sale",
    "min_age": null,
    "featured": false,
    "kids": false,
@@ -951,7 +1042,7 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/35/2506/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/35/2506/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/vegan-paradise",
-   "buy_url": "https://boletos.prticket.com/events/es/vegan-paradise"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2506"
   },
   {
    "slug": "pizza-beer-26",
@@ -1047,6 +1138,37 @@
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/467/2432/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/convencionholistica",
    "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2432"
+  },
+  {
+   "slug": "sound-magic",
+   "id": null,
+   "title": "The Sound of Magic",
+   "venue": "Teatro Tapia, Viejo San Juan",
+   "location": "Teatro Tapia, Viejo San Juan",
+   "category": "teatro",
+   "tags": [],
+   "dates": [
+    {
+     "start": "2027-04-24T20:00:00-04:00",
+     "has_time": true
+    }
+   ],
+   "next": "2027-04-24T20:00:00-04:00",
+   "date_count": 1,
+   "recurring": null,
+   "ongoing": null,
+   "price_from": 21.0,
+   "price_label": "$21",
+   "fees_extra": true,
+   "status": "coming_soon",
+   "min_age": null,
+   "featured": false,
+   "kids": false,
+   "badge": null,
+   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/36/2530/m_poster.jpg",
+   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/36/2530/m_banner.jpg",
+   "url": "https://boletos.prticket.com/events/es/sound-magic",
+   "buy_url": "https://boletos.prticket.com/events/es/sound-magic"
   },
   {
    "slug": "rickycolonesencia",
