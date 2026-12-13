@@ -254,18 +254,21 @@ def event_slugs(frontpage_html: str) -> list[str]:
     return out
 
 
-def slugs_from_search_data(front_html: str, source) -> list[str]:
-    """Backup list of events: palco4's 'EventsInformationForSearchEngine' data file, linked from every page."""
+def search_data(front_html: str, source) -> dict:
+    """palco4's 'EventsInformationForSearchEngine' data file, linked from every page: every event's slug
+    and venue address. Returns {slug: {venue, street, locality, region}} in palco4's order."""
     m = re.search(r'src=["\']([^"\']*EventsInformationForSearchEngine[^"\']*)', front_html)
     if not m:
-        return []
+        return {}
     text = source.get_url(html.unescape(m.group(1)))
     data = json.loads(text[text.index("{"): text.rindex("}") + 1])
-    out = []
+    out = {}
     for e in data.get("events", []):
         slug = str(e.get("urlF") or "").strip("/")
         if re.fullmatch(r"[A-Za-z0-9_\-]+", slug) and slug not in NON_EVENT_SLUGS and slug not in out:
-            out.append(slug)
+            clean = lambda v: " ".join(str(v or "").split()) or None
+            out[slug] = {"venue": clean(e.get("nR")), "street": clean(e.get("dR")),
+                         "locality": clean(e.get("pbR")), "region": clean(e.get("prR"))}
     return out
 
 
@@ -628,13 +631,15 @@ def main(argv=None) -> int:
         return 1
 
     slugs = event_slugs(front)
+    try:
+        info = search_data(front, source)
+    except Exception as err:  # noqa: BLE001
+        info = {}
+        print(f"Could not read palco4's search-engine event list: {err}")
     if not slugs:
         print("Front page had no event links: " + describe_page(front))
-        try:
-            slugs = slugs_from_search_data(front, source)
-            print(f"Using palco4's search-engine event list instead: {len(slugs)} events")
-        except Exception as err:  # noqa: BLE001
-            print(f"Backup event list failed too: {err}")
+        slugs = list(info)
+        print(f"Using palco4's search-engine event list instead: {len(slugs)} events")
     slugs += [s for s, o in overrides.items() if o.get("include") and s not in slugs]
     if not slugs:
         print("ERROR: no event links found on the front page. events.json left unchanged.", file=sys.stderr)
@@ -675,6 +680,10 @@ def main(argv=None) -> int:
     events.sort(key=lambda e: (e["next"] or "9999", e["title"]))
     cancelled.sort(key=lambda e: (e["next"], e["title"]))
     everything = events + cancelled
+    for e in everything:  # venue address from palco4's records (for Google's event listings)
+        a = info.get(e["slug"])
+        if a and any(a.values()):
+            e["address"] = a
     if len(previous) == len(everything) and [previous.get(e["slug"]) for e in everything] == everything:
         print(f"No changes ({len(events)} events); {out} left as is.")
         return 0
