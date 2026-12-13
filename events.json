@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T22:56:51-04:00",
+ "generated_at": "2026-12-12T23:46:02-04:00",
  "source": "https://boletos.prticket.com/events/es/frontpage",
  "categories": [
   {
@@ -37,41 +37,6 @@
  ],
  "events": [
   {
-   "slug": "supernatural",
-   "id": "2483",
-   "title": "Supernatural",
-   "venue": "Multiple Locations",
-   "location": "Bambalinas, Aguada · Studio 58, Guayama · Abracadabra, San Juan",
-   "category": "comedia",
-   "tags": [],
-   "dates": [
-    {
-     "start": "2026-12-12T20:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2026-12-19T20:00:00-04:00",
-     "has_time": true
-    }
-   ],
-   "next": "2026-12-12T20:00:00-04:00",
-   "date_count": 3,
-   "recurring": null,
-   "ongoing": null,
-   "price_from": 30.0,
-   "price_label": "$30",
-   "fees_extra": true,
-   "status": "on_sale",
-   "min_age": null,
-   "featured": false,
-   "kids": false,
-   "badge": null,
-   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/494/2483/m_poster.jpg",
-   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/494/2483/m_banner.jpg",
-   "url": "https://boletos.prticket.com/events/es/supernatural",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2483"
-  },
-  {
    "slug": "tcs",
    "id": "2495",
    "title": "The Champions Series: Dallas Pulse vs Cangrejeras",
@@ -102,7 +67,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/12/2495/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/12/2495/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/tcs",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2495"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2495",
+   "address": {
+    "venue": "Coliseo Roberto Clemente",
+    "street": "Av. Franklin Delano Roosevelt",
+    "locality": "San Juan",
+    "region": "Hato Rey"
+   }
   },
   {
    "slug": "changos26",
@@ -133,7 +104,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/62/2475/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/62/2475/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/changos26",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2475"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2475",
+   "address": {
+    "venue": "Complejo Deportivo Gelito Ortega",
+    "street": "Cll Achiote",
+    "locality": "Naranjito",
+    "region": "Puerto Rico"
+   }
   },
   {
    "slug": "nochesdeimpro",
@@ -168,7 +145,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/190/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/190/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/nochesdeimpro",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=190"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=190",
+   "address": {
+    "venue": "Café Teatro El Shorty",
+    "street": "#607 Calle del Parque",
+    "locality": "Santurce",
+    "region": "San Juan"
+   }
   },
   {
    "slug": "lunayvecky",
@@ -203,7 +186,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/2529/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/2529/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/lunayvecky",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2529"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2529",
+   "address": {
+    "venue": "Café Teatro El Shorty",
+    "street": "#607 Calle del Parque",
+    "locality": "Santurce",
+    "region": "San Juan"
+   }
   },
   {
    "slug": "hazme-cafe",
@@ -234,7 +223,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/2501/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/2501/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/hazme-cafe",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2501"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2501",
+   "address": {
+    "venue": "Café Teatro El Shorty",
+    "street": "#607 Calle del Parque",
+    "locality": "Santurce",
+    "region": "San Juan"
+   }
   },
   {
    "slug": "musicos-ambulantes",
@@ -265,7 +260,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2498/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2498/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/musicos-ambulantes",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2498"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2498",
+   "address": {
+    "venue": "Abracadabra Counter Cafe",
+    "street": "1651 Av. Maniel Fernández Juncos Santurce",
+    "locality": "San Juan",
+    "region": "San Juan"
+   }
   },
   {
    "slug": "mauro",
@@ -296,7 +297,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2531/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2531/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/mauro",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2531"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2531",
+   "address": {
+    "venue": "Abracadabra Counter Cafe",
+    "street": "1651 Av. Maniel Fernández Juncos Santurce",
+    "locality": "San Juan",
+    "region": "San Juan"
+   }
   },
   {
    "slug": "entrelazos-concierto",
@@ -327,7 +334,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2503/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2503/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/entrelazos-concierto",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2503"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2503",
+   "address": {
+    "venue": "Abracadabra Counter Cafe",
+    "street": "1651 Av. Maniel Fernández Juncos Santurce",
+    "locality": "San Juan",
+    "region": "San Juan"
+   }
   },
   {
    "slug": "cangrejeros26",
@@ -378,7 +391,50 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/42/289/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/42/289/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/cangrejeros26",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=289"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=289",
+   "address": {
+    "venue": "Estadio Hiram Bithorn, San Juan",
+    "street": "Av. Franklin Delano Roosevelt",
+    "locality": "San Juan",
+    "region": "Puerto Rico"
+   }
+  },
+  {
+   "slug": "supernatural",
+   "id": "2483",
+   "title": "Supernatural",
+   "venue": "Multiple Locations",
+   "location": "Bambalinas, Aguada · Studio 58, Guayama · Abracadabra, San Juan",
+   "category": "comedia",
+   "tags": [],
+   "dates": [
+    {
+     "start": "2026-12-19T20:00:00-04:00",
+     "has_time": true
+    }
+   ],
+   "next": "2026-12-19T20:00:00-04:00",
+   "date_count": 3,
+   "recurring": null,
+   "ongoing": null,
+   "price_from": 30.0,
+   "price_label": "$30",
+   "fees_extra": true,
+   "status": "on_sale",
+   "min_age": null,
+   "featured": false,
+   "kids": false,
+   "badge": null,
+   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/494/2483/m_poster.jpg",
+   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/494/2483/m_banner.jpg",
+   "url": "https://boletos.prticket.com/events/es/supernatural",
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2483",
+   "address": {
+    "venue": "Multiple Locations",
+    "street": ".",
+    "locality": "Mayaguez",
+    "region": "Mayaguez"
+   }
   },
   {
    "slug": "arcangel-afterparty",
@@ -409,7 +465,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/50/2533/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/50/2533/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/arcangel-afterparty",
-   "buy_url": "https://boletos.prticket.com/events/es/arcangel-afterparty"
+   "buy_url": "https://boletos.prticket.com/events/es/arcangel-afterparty",
+   "address": {
+    "venue": "Club Brava",
+    "street": "6063 Av. Isla Verde",
+    "locality": "Carolina",
+    "region": "Puerto Rico"
+   }
   },
   {
    "slug": "perreo",
@@ -440,7 +502,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/627/2509/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/627/2509/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/perreo",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2509"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2509",
+   "address": {
+    "venue": "Casilda Sunset Rooftop",
+    "street": "76 Av. Las Nereidas, Cataño, 00962",
+    "locality": "Catano",
+    "region": "Catano"
+   }
   },
   {
    "slug": "bailabledenavidad",
@@ -471,7 +539,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/49/2218/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/49/2218/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/bailabledenavidad",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2218"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2218",
+   "address": {
+    "venue": "Sheraton Puerto Rico Hotel & Casino",
+    "street": "200 Convention Boulevard",
+    "locality": "San Juan",
+    "region": "Puerto Rico"
+   }
   },
   {
    "slug": "cristiano",
@@ -514,7 +588,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/2496/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/2496/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/cristiano",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2496"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2496",
+   "address": {
+    "venue": "Café Teatro El Shorty",
+    "street": "#607 Calle del Parque",
+    "locality": "Santurce",
+    "region": "San Juan"
+   }
   },
   {
    "slug": "bubbles2027",
@@ -545,7 +625,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/50/2231/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/50/2231/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/bubbles2027",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2231"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2231",
+   "address": {
+    "venue": "Club Brava",
+    "street": "6063 Av. Isla Verde",
+    "locality": "Carolina",
+    "region": "Puerto Rico"
+   }
   },
   {
    "slug": "tradicionalbailedelavisperadereyes",
@@ -576,7 +662,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/49/2244/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/49/2244/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/tradicionalbailedelavisperadereyes",
-   "buy_url": "https://boletos.prticket.com/events/es/tradicionalbailedelavisperadereyes"
+   "buy_url": "https://boletos.prticket.com/events/es/tradicionalbailedelavisperadereyes",
+   "address": {
+    "venue": "Sheraton Puerto Rico Hotel & Casino",
+    "street": "200 Convention Boulevard",
+    "locality": "San Juan",
+    "region": "Puerto Rico"
+   }
   },
   {
    "slug": "puertoricosekaijucon",
@@ -613,7 +705,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/601/2350/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/601/2350/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/puertoricosekaijucon",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2350"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2350",
+   "address": {
+    "venue": "Coliseo Marcelo Trujillo",
+    "street": "3 Calle Dr. Vidal",
+    "locality": "Humacao",
+    "region": "Puerto Rico"
+   }
   },
   {
    "slug": "makethishappen",
@@ -644,7 +742,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/351/2170/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/351/2170/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/makethishappen",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2170"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2170",
+   "address": {
+    "venue": "Parque Forestal La Marquesa",
+    "street": "PR-834",
+    "locality": "Guaynabo",
+    "region": "Guaynabo"
+   }
   },
   {
    "slug": "primavera",
@@ -679,7 +783,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/524/2486/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/524/2486/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/primavera",
-   "buy_url": "https://boletos.prticket.com/events/es/primavera"
+   "buy_url": "https://boletos.prticket.com/events/es/primavera",
+   "address": {
+    "venue": "Centro de Bellas Artes de Santurce",
+    "street": "Ave. Ponce De León Pda. 22 1/2",
+    "locality": "San Juan",
+    "region": "San Juan"
+   }
   },
   {
    "slug": "dragacadabra",
@@ -712,7 +822,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2122/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2122/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/dragacadabra",
-   "buy_url": "https://boletos.prticket.com/events/es/dragacadabra"
+   "buy_url": "https://boletos.prticket.com/events/es/dragacadabra",
+   "address": {
+    "venue": "Abracadabra Counter Cafe",
+    "street": "1651 Av. Maniel Fernández Juncos Santurce",
+    "locality": "San Juan",
+    "region": "San Juan"
+   }
   },
   {
    "slug": "trolls",
@@ -747,7 +863,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/36/2510/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/36/2510/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/trolls",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2510"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2510",
+   "address": {
+    "venue": "Teatro Tapia, Viejo San Juan",
+    "street": "Calle Fortaleza, C. de la Fortaleza",
+    "locality": "San Juan",
+    "region": "Puerto Rico"
+   }
   },
   {
    "slug": "ndi-morovis",
@@ -778,7 +900,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/624/2487/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/624/2487/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/ndi-morovis",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2487"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2487",
+   "address": {
+    "venue": "Royal Ballroom",
+    "street": "Carr. 617 Km. 3.1, sector Cuatro Calles",
+    "locality": "Morovis",
+    "region": "Morovis"
+   }
   },
   {
    "slug": "deps",
@@ -809,7 +937,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/36/2476/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/36/2476/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/deps",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2476"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2476",
+   "address": {
+    "venue": "Teatro Tapia, Viejo San Juan",
+    "street": "Calle Fortaleza, C. de la Fortaleza",
+    "locality": "San Juan",
+    "region": "Puerto Rico"
+   }
   },
   {
    "slug": "quien-mato-a-rene",
@@ -859,7 +993,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/494/2332/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/494/2332/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/quien-mato-a-rene",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2332"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2332",
+   "address": {
+    "venue": "Multiple Locations",
+    "street": ".",
+    "locality": "Mayaguez",
+    "region": "Mayaguez"
+   }
   },
   {
    "slug": "winterclash2027",
@@ -890,7 +1030,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/70/2277/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/70/2277/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/winterclash2027",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2277"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2277",
+   "address": {
+    "venue": "Coliseito Pedrín Zorrilla",
+    "street": "Calle Nemesio R. Canales",
+    "locality": "San Juan",
+    "region": "Puerto Rico"
+   }
   },
   {
    "slug": "itf-morovis",
@@ -921,7 +1067,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/637/2528/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/637/2528/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/itf-morovis",
-   "buy_url": "https://boletos.prticket.com/events/es/itf-morovis"
+   "buy_url": "https://boletos.prticket.com/events/es/itf-morovis",
+   "address": {
+    "venue": "Coliseo José Pepe Huyke",
+    "street": "8HHR+RWG, Calle Cancha, Morovis, 00687",
+    "locality": "Morovis",
+    "region": "Morovis"
+   }
   },
   {
    "slug": "vegan-paradise",
@@ -952,7 +1104,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/35/2506/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/35/2506/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/vegan-paradise",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2506"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2506",
+   "address": {
+    "venue": "Centro de Convenciones P.R.",
+    "street": "100 Blvr. Saint John",
+    "locality": "San Juan",
+    "region": "San Juan"
+   }
   },
   {
    "slug": "pizza-beer-26",
@@ -985,7 +1143,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/596/2492/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/596/2492/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/pizza-beer-26",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2492"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2492",
+   "address": {
+    "venue": "Parque de las Ciencias",
+    "street": "1500 Ramón Luis Rivera Ave, Bayamón, 00961",
+    "locality": "Bayamon",
+    "region": "Bayamon"
+   }
   },
   {
    "slug": "gomba-aniversario",
@@ -1016,7 +1180,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/9/2497/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/9/2497/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/gomba-aniversario",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2497"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2497",
+   "address": {
+    "venue": "FOK Brewing",
+    "street": "Road 189 Km 2.8",
+    "locality": "Caguas",
+    "region": "Caguas"
+   }
   },
   {
    "slug": "convencionholistica",
@@ -1047,7 +1217,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/467/2432/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/467/2432/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/convencionholistica",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2432"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2432",
+   "address": {
+    "venue": "Ponce Hilton Golf & Casino Resort",
+    "street": "1150 Avenida Caribe",
+    "locality": "Ponce",
+    "region": "Ponce"
+   }
   },
   {
    "slug": "sound-magic",
@@ -1078,7 +1254,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/36/2530/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/36/2530/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/sound-magic",
-   "buy_url": "https://boletos.prticket.com/events/es/sound-magic"
+   "buy_url": "https://boletos.prticket.com/events/es/sound-magic",
+   "address": {
+    "venue": "Teatro Tapia, Viejo San Juan",
+    "street": "Calle Fortaleza, C. de la Fortaleza",
+    "locality": "San Juan",
+    "region": "Puerto Rico"
+   }
   },
   {
    "slug": "rickycolonesencia",
@@ -1109,7 +1291,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/59/2485/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/59/2485/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/rickycolonesencia",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2485"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2485",
+   "address": {
+    "venue": "Moneró Café Teatro y Bar (CBA Caguas)",
+    "street": "Calle Padial, Esquina, C. Ruiz Belvis",
+    "locality": "Caguas",
+    "region": "Puerto Rico"
+   }
   },
   {
    "slug": "cangrejeras-santurce-27",
@@ -1135,7 +1323,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/12/2504/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/12/2504/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/cangrejeras-santurce-27",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2504"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2504",
+   "address": {
+    "venue": "Coliseo Roberto Clemente",
+    "street": "Av. Franklin Delano Roosevelt",
+    "locality": "San Juan",
+    "region": "Hato Rey"
+   }
   },
   {
    "slug": "bundle-borimbiano",
@@ -1161,7 +1355,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/6/2508/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/6/2508/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/bundle-borimbiano",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2508"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2508",
+   "address": {
+    "venue": "Online venue",
+    "street": "SAN JUAN",
+    "locality": "SAN JUAN",
+    "region": "PUERTO RICO"
+   }
   },
   {
    "slug": "la-marquesa2",
@@ -1193,7 +1393,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/26/355/1306/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/26/355/1306/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/la-marquesa2",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=1306"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=1306",
+   "address": {
+    "venue": "Parque Forestal La Marquesa",
+    "street": "PR-834",
+    "locality": "Guaynabo",
+    "region": "Guaynabo"
+   }
   },
   {
    "slug": "guaynabito-corozal",
@@ -1219,7 +1425,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/6/2502/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/6/2502/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/guaynabito-corozal",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2502"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2502",
+   "address": {
+    "venue": "Online venue",
+    "street": "SAN JUAN",
+    "locality": "SAN JUAN",
+    "region": "PUERTO RICO"
+   }
   },
   {
    "slug": "entrada",
@@ -1247,7 +1459,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/26/355/1305/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/26/355/1305/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/entrada",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=1305"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=1305",
+   "address": {
+    "venue": "Parque Forestal La Marquesa",
+    "street": "PR-834",
+    "locality": "Guaynabo",
+    "region": "Guaynabo"
+   }
   },
   {
    "slug": "la-marquesa3",
@@ -1275,7 +1493,13 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/26/355/1307/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/26/355/1307/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/la-marquesa3",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=1307"
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=1307",
+   "address": {
+    "venue": "Parque Forestal La Marquesa",
+    "street": "PR-834",
+    "locality": "Guaynabo",
+    "region": "Guaynabo"
+   }
   }
  ],
  "cancelled": []
