@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T07:08:27-04:00",
+ "generated_at": "2026-12-12T22:56:51-04:00",
  "source": "https://boletos.prticket.com/events/es/frontpage",
  "categories": [
   {
@@ -36,107 +36,6 @@
   }
  ],
  "events": [
-  {
-   "slug": "jump",
-   "id": "2507",
-   "title": "JUMP School Invitational '26",
-   "venue": "JUMP Sports Development Center",
-   "location": "JUMP Sports Development Center",
-   "category": "deportes",
-   "tags": [],
-   "dates": [
-    {
-     "start": "2026-12-12T11:00:00-04:00",
-     "has_time": true
-    }
-   ],
-   "next": "2026-12-12T11:00:00-04:00",
-   "date_count": 3,
-   "recurring": null,
-   "ongoing": null,
-   "price_from": 10.0,
-   "price_label": "$10",
-   "fees_extra": false,
-   "status": "on_sale",
-   "min_age": null,
-   "featured": false,
-   "kids": false,
-   "badge": "Por día",
-   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/626/2507/m_poster.jpg",
-   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/626/2507/m_banner.jpg",
-   "url": "https://boletos.prticket.com/events/es/jump",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2507"
-  },
-  {
-   "slug": "rocky-horror",
-   "id": "2500",
-   "title": "El Rocky Horror Show",
-   "venue": "Abracadabra Counter Cafe",
-   "location": "Abracadabra Counter Cafe",
-   "category": "teatro",
-   "tags": [],
-   "dates": [
-    {
-     "start": "2026-12-12T20:00:00-04:00",
-     "has_time": true
-    }
-   ],
-   "next": "2026-12-12T20:00:00-04:00",
-   "date_count": 2,
-   "recurring": null,
-   "ongoing": null,
-   "price_from": 20.0,
-   "price_label": "$20",
-   "fees_extra": true,
-   "status": "on_sale",
-   "min_age": null,
-   "featured": false,
-   "kids": false,
-   "badge": null,
-   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2500/m_poster.jpg",
-   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2500/m_banner.jpg",
-   "url": "https://boletos.prticket.com/events/es/rocky-horror",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2500"
-  },
-  {
-   "slug": "santurcia",
-   "id": "2439",
-   "title": "Santurcia",
-   "venue": "Café Teatro El Shorty",
-   "location": "Café Teatro El Shorty",
-   "category": "teatro",
-   "tags": [],
-   "dates": [
-    {
-     "start": "2026-12-12T20:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2026-12-18T20:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2026-12-19T20:00:00-04:00",
-     "has_time": true
-    }
-   ],
-   "next": "2026-12-12T20:00:00-04:00",
-   "date_count": null,
-   "recurring": "Vie y sáb",
-   "ongoing": null,
-   "price_from": 25.0,
-   "price_label": "$25",
-   "fees_extra": true,
-   "status": "on_sale",
-   "min_age": null,
-   "featured": false,
-   "kids": false,
-   "badge": null,
-   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/2439/m_poster.jpg",
-   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/2439/m_banner.jpg",
-   "url": "https://boletos.prticket.com/events/es/santurcia",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2439"
-  },
   {
    "slug": "supernatural",
    "id": "2483",
@@ -480,6 +379,37 @@
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/42/289/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/cangrejeros26",
    "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=289"
+  },
+  {
+   "slug": "arcangel-afterparty",
+   "id": null,
+   "title": "Arcángel : Official Concert After Party",
+   "venue": "Club Brava",
+   "location": "Club Brava",
+   "category": "otros",
+   "tags": [],
+   "dates": [
+    {
+     "start": "2026-12-19T23:00:00-04:00",
+     "has_time": true
+    }
+   ],
+   "next": "2026-12-19T23:00:00-04:00",
+   "date_count": 1,
+   "recurring": null,
+   "ongoing": null,
+   "price_from": 20.0,
+   "price_label": "$20",
+   "fees_extra": true,
+   "status": "coming_soon",
+   "min_age": null,
+   "featured": false,
+   "kids": false,
+   "badge": null,
+   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/50/2533/m_poster.jpg",
+   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/50/2533/m_banner.jpg",
+   "url": "https://boletos.prticket.com/events/es/arcangel-afterparty",
+   "buy_url": "https://boletos.prticket.com/events/es/arcangel-afterparty"
   },
   {
    "slug": "perreo",
