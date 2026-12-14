@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T13:45:15-04:00",
+ "generated_at": "2026-12-14T03:56:10-04:00",
  "source": "https://boletos.prticket.com/events/es/frontpage",
  "categories": [
   {
@@ -36,85 +36,6 @@
   }
  ],
  "events": [
-  {
-   "slug": "tcs",
-   "id": "2495",
-   "title": "The Champions Series: Dallas Pulse vs Cangrejeras",
-   "venue": "Coliseo Roberto Clemente",
-   "location": "Coliseo Roberto Clemente",
-   "category": "deportes",
-   "tags": [
-    "Recommended"
-   ],
-   "dates": [
-    {
-     "start": "2026-12-13T18:30:00-04:00",
-     "has_time": true
-    }
-   ],
-   "next": "2026-12-13T18:30:00-04:00",
-   "date_count": 2,
-   "recurring": null,
-   "ongoing": null,
-   "price_from": 10.0,
-   "price_label": "$10",
-   "fees_extra": false,
-   "status": "on_sale",
-   "min_age": null,
-   "featured": true,
-   "kids": false,
-   "badge": "Voleibol",
-   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/12/2495/m_poster.jpg",
-   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/12/2495/m_banner.jpg",
-   "url": "https://boletos.prticket.com/events/es/tcs",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2495",
-   "address": {
-    "venue": "Coliseo Roberto Clemente",
-    "street": "Av. Franklin Delano Roosevelt",
-    "locality": "San Juan",
-    "region": "Hato Rey"
-   }
-  },
-  {
-   "slug": "changos26",
-   "id": "2475",
-   "title": "Los Changos de Naranjito - Temporada 2026",
-   "venue": "Complejo Deportivo Gelito Ortega",
-   "location": "Complejo Deportivo Gelito Ortega",
-   "category": "deportes",
-   "tags": [
-    "teatro",
-    "deportes y más en Puerto Rico."
-   ],
-   "dates": [
-    {
-     "start": "2026-12-13T19:00:00-04:00",
-     "has_time": true
-    }
-   ],
-   "next": "2026-12-13T19:00:00-04:00",
-   "date_count": 1,
-   "recurring": null,
-   "ongoing": null,
-   "price_from": 10.0,
-   "price_label": "$10",
-   "fees_extra": false,
-   "status": "on_sale",
-   "min_age": null,
-   "featured": false,
-   "kids": false,
-   "badge": "BSN",
-   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/62/2475/m_poster.jpg",
-   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/62/2475/m_banner.jpg",
-   "url": "https://boletos.prticket.com/events/es/changos26",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2475",
-   "address": {
-    "venue": "Complejo Deportivo Gelito Ortega",
-    "street": "Cll Achiote",
-    "locality": "Naranjito",
-    "region": "Puerto Rico"
-   }
-  },
   {
    "slug": "nochesdeimpro",
    "id": "190",
@@ -242,7 +163,7 @@
   },
   {
    "slug": "musicos-ambulantes",
-   "id": "2498",
+   "id": null,
    "title": "Los Músicos Ambulantes",
    "venue": "Abracadabra Counter Cafe",
    "location": "Abracadabra Counter Cafe",
@@ -272,7 +193,7 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2498/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2498/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/musicos-ambulantes",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2498",
+   "buy_url": "https://boletos.prticket.com/events/es/musicos-ambulantes",
    "address": {
     "venue": "Abracadabra Counter Cafe",
     "street": "1651 Av. Maniel Fernández Juncos Santurce",

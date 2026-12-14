@@ -1,8 +1,6 @@
 Front page had no event links: 326867 chars, title='PRticket.com | Boletos para conciertos, teatro, deportes y m&aacute;s en Puerto ', '/events/' x258, sample hrefs=['https://boletos.prticket.com/events/es/frontpage', 'https://boletos.prticket.com/events/en/frontpage', 'https://boletos.prticket.com/events/es/frontpage', 'https://dgxrvn37x26wa.cloudfront.net/events/empresa/4/icons/canal/7/favicon-180x180.png', 'https://dgxrvn37x26wa.cloudfront.net/events/empresa/4/icons/canal/7/favicon-16x16.png'], blocked-page markers=['captcha']
-Using palco4's search-engine event list instead: 38 events
-Wrote 38 events to events.json (38 links on the front page)
-  deportes    2026-12-13T18:30     $10  on_sale     The Champions Series: Dallas Pulse vs Cangrejeras  [tcs]
-  deportes    2026-12-13T19:00     $10  on_sale     Los Changos de Naranjito - Temporada 2026  [changos26]
+Using palco4's search-engine event list instead: 36 events
+Wrote 36 events to events.json (36 links on the front page)
   comedia     2026-12-14T20:00     $18  on_sale     Noches de Impro  [nochesdeimpro]
   deportes    2026-12-15T00:00     $20  on_sale     Luna y Vecky - Desconcierto  [lunayvecky]
   comedia     2026-12-15T19:00     $15  on_sale     Hazme Café  [hazme-cafe]
