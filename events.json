@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T01:10:00-04:00",
+ "generated_at": "2026-12-15T12:03:16-04:00",
  "source": "https://boletos.prticket.com/events/es/frontpage",
  "categories": [
   {
@@ -42,10 +42,9 @@
    "title": "Luna y Vecky - Desconcierto",
    "venue": "Café Teatro El Shorty",
    "location": "Café Teatro El Shorty",
-   "category": "deportes",
+   "category": "comedia",
    "tags": [
-    "teatro",
-    "deportes y más en Puerto Rico."
+    "Teatro"
    ],
    "dates": [
     {
@@ -82,15 +81,12 @@
   },
   {
    "slug": "hazme-cafe",
-   "id": "2501",
+   "id": null,
    "title": "Hazme Café",
    "venue": "Café Teatro El Shorty",
    "location": "Café Teatro El Shorty",
    "category": "comedia",
-   "tags": [
-    "teatro",
-    "deportes y más en Puerto Rico."
-   ],
+   "tags": [],
    "dates": [
     {
      "start": "2026-12-15T19:00:00-04:00",
@@ -112,7 +108,7 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/2501/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/2501/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/hazme-cafe",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2501",
+   "buy_url": "https://boletos.prticket.com/events/es/hazme-cafe",
    "address": {
     "venue": "Café Teatro El Shorty",
     "street": "#607 Calle del Parque",
@@ -127,10 +123,7 @@
    "venue": "Abracadabra Counter Cafe",
    "location": "Abracadabra Counter Cafe",
    "category": "teatro",
-   "tags": [
-    "teatro",
-    "deportes y más en Puerto Rico."
-   ],
+   "tags": [],
    "dates": [
     {
      "start": "2026-12-16T19:00:00-04:00",
@@ -190,11 +183,8 @@
    "title": "Mauro Live Session",
    "venue": "Abracadabra Counter Cafe",
    "location": "Abracadabra Counter Cafe",
-   "category": "deportes",
-   "tags": [
-    "teatro",
-    "deportes y más en Puerto Rico."
-   ],
+   "category": "conciertos",
+   "tags": [],
    "dates": [
     {
      "start": "2026-12-17T20:00:00-04:00",
@@ -231,10 +221,7 @@
    "venue": "Abracadabra Counter Cafe",
    "location": "Abracadabra Counter Cafe",
    "category": "conciertos",
-   "tags": [
-    "teatro",
-    "deportes y más en Puerto Rico."
-   ],
+   "tags": [],
    "dates": [
     {
      "start": "2026-12-18T20:00:00-04:00",
@@ -328,10 +315,7 @@
    "venue": "Multiple Locations",
    "location": "Bambalinas, Aguada · Studio 58, Guayama · Abracadabra, San Juan",
    "category": "comedia",
-   "tags": [
-    "teatro",
-    "deportes y más en Puerto Rico."
-   ],
+   "tags": [],
    "dates": [
     {
      "start": "2026-12-19T20:00:00-04:00",
@@ -363,15 +347,12 @@
   },
   {
    "slug": "arcangel-afterparty",
-   "id": null,
+   "id": "2533",
    "title": "Arcángel : Official Concert After Party",
    "venue": "Club Brava",
    "location": "Club Brava",
-   "category": "deportes",
-   "tags": [
-    "teatro",
-    "deportes y más en Puerto Rico."
-   ],
+   "category": "otros",
+   "tags": [],
    "dates": [
     {
      "start": "2026-12-19T23:00:00-04:00",
@@ -385,7 +366,7 @@
    "price_from": 20.0,
    "price_label": "$20",
    "fees_extra": true,
-   "status": "coming_soon",
+   "status": "on_sale",
    "min_age": null,
    "featured": false,
    "kids": false,
@@ -393,7 +374,7 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/50/2533/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/50/2533/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/arcangel-afterparty",
-   "buy_url": "https://boletos.prticket.com/events/es/arcangel-afterparty",
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2533",
    "address": {
     "venue": "Club Brava",
     "street": "6063 Av. Isla Verde",
@@ -408,10 +389,7 @@
    "venue": "Casilda Sunset Rooftop",
    "location": "Casilda Sunset Rooftop",
    "category": "conciertos",
-   "tags": [
-    "teatro",
-    "deportes y más en Puerto Rico."
-   ],
+   "tags": [],
    "dates": [
     {
      "start": "2026-12-23T18:00:00-04:00",
@@ -448,10 +426,7 @@
    "venue": "Sheraton Puerto Rico Hotel & Casino",
    "location": "Sheraton Puerto Rico Hotel & Casino",
    "category": "conciertos",
-   "tags": [
-    "teatro",
-    "deportes y más en Puerto Rico."
-   ],
+   "tags": [],
    "dates": [
     {
      "start": "2026-12-25T19:00:00-04:00",
@@ -488,10 +463,7 @@
    "venue": "Café Teatro El Shorty",
    "location": "Café Teatro El Shorty",
    "category": "comedia",
-   "tags": [
-    "teatro",
-    "deportes y más en Puerto Rico."
-   ],
+   "tags": [],
    "dates": [
     {
      "start": "2026-12-26T20:00:00-04:00",
@@ -540,10 +512,7 @@
    "venue": "Club Brava",
    "location": "Club Brava",
    "category": "conciertos",
-   "tags": [
-    "teatro",
-    "deportes y más en Puerto Rico."
-   ],
+   "tags": [],
    "dates": [
     {
      "start": "2026-12-31T22:00:00-04:00",
@@ -580,10 +549,7 @@
    "venue": "Sheraton Puerto Rico Hotel & Casino",
    "location": "Sheraton Puerto Rico Hotel & Casino",
    "category": "conciertos",
-   "tags": [
-    "teatro",
-    "deportes y más en Puerto Rico."
-   ],
+   "tags": [],
    "dates": [
     {
      "start": "2027-01-05T19:30:00-04:00",
@@ -663,10 +629,7 @@
    "venue": "Parque Forestal La Marquesa",
    "location": "Parque Forestal La Marquesa, Guaynabo",
    "category": "festivales",
-   "tags": [
-    "teatro",
-    "deportes y más en Puerto Rico."
-   ],
+   "tags": [],
    "dates": [
     {
      "start": "2027-01-16T00:00:00-04:00",
@@ -703,10 +666,7 @@
    "venue": "Centro de Bellas Artes de Santurce",
    "location": "Centro de Bellas Artes de Santurce",
    "category": "teatro",
-   "tags": [
-    "teatro",
-    "deportes y más en Puerto Rico."
-   ],
+   "tags": [],
    "dates": [
     {
      "start": "2027-01-22T19:00:00-04:00",
@@ -786,10 +746,7 @@
    "venue": "Teatro Tapia, Viejo San Juan",
    "location": "Teatro Tapia, Viejo San Juan",
    "category": "teatro",
-   "tags": [
-    "teatro",
-    "deportes y más en Puerto Rico."
-   ],
+   "tags": [],
    "dates": [
     {
      "start": "2027-01-30T19:00:00-04:00",
@@ -830,10 +787,7 @@
    "venue": "Royal Ballroom",
    "location": "Royal Ballroom",
    "category": "comedia",
-   "tags": [
-    "teatro",
-    "deportes y más en Puerto Rico."
-   ],
+   "tags": [],
    "dates": [
     {
      "start": "2027-02-12T20:00:00-04:00",
@@ -870,10 +824,7 @@
    "venue": "Teatro Tapia, Viejo San Juan",
    "location": "Teatro Tapia, Viejo San Juan",
    "category": "comedia",
-   "tags": [
-    "teatro",
-    "deportes y más en Puerto Rico."
-   ],
+   "tags": [],
    "dates": [
     {
      "start": "2027-02-13T20:00:00-04:00",
@@ -909,11 +860,8 @@
    "title": "Noche Erotik",
    "venue": "Abracadabra Counter Cafe",
    "location": "Abracadabra Counter Cafe",
-   "category": "deportes",
-   "tags": [
-    "teatro",
-    "deportes y más en Puerto Rico."
-   ],
+   "category": "otros",
+   "tags": [],
    "dates": [
     {
      "start": "2027-02-20T19:00:00-04:00",
@@ -1006,10 +954,7 @@
    "venue": "Coliseito Pedrín Zorrilla",
    "location": "Coliseito Pedrín Zorrilla",
    "category": "festivales",
-   "tags": [
-    "teatro",
-    "deportes y más en Puerto Rico."
-   ],
+   "tags": [],
    "dates": [
     {
      "start": "2027-02-27T10:00:00-04:00",
@@ -1046,10 +991,7 @@
    "venue": "Coliseo José Pepe Huyke",
    "location": "Coliseo José Pepe Huyke",
    "category": "deportes",
-   "tags": [
-    "teatro",
-    "deportes y más en Puerto Rico."
-   ],
+   "tags": [],
    "dates": [
     {
      "start": "2027-03-06T17:00:00-04:00",
@@ -1086,10 +1028,7 @@
    "venue": "Centro de Convenciones P.R.",
    "location": "Centro de Convenciones P.R.",
    "category": "gastronomia",
-   "tags": [
-    "teatro",
-    "deportes y más en Puerto Rico."
-   ],
+   "tags": [],
    "dates": [
     {
      "start": "2027-03-07T10:00:00-04:00",
@@ -1165,10 +1104,7 @@
    "venue": "FOK Brewing",
    "location": "FOK Brewing",
    "category": "conciertos",
-   "tags": [
-    "teatro",
-    "deportes y más en Puerto Rico."
-   ],
+   "tags": [],
    "dates": [
     {
      "start": "2027-04-17T19:00:00-04:00",
@@ -1205,10 +1141,7 @@
    "venue": "Ponce Hilton Golf & Casino Resort",
    "location": "Ponce Hilton Golf & Casino Resort",
    "category": "festivales",
-   "tags": [
-    "teatro",
-    "deportes y más en Puerto Rico."
-   ],
+   "tags": [],
    "dates": [
     {
      "start": "2027-04-24T10:00:00-04:00",
@@ -1244,11 +1177,8 @@
    "title": "The Sound of Magic",
    "venue": "Teatro Tapia, Viejo San Juan",
    "location": "Teatro Tapia, Viejo San Juan",
-   "category": "deportes",
-   "tags": [
-    "teatro",
-    "deportes y más en Puerto Rico."
-   ],
+   "category": "teatro",
+   "tags": [],
    "dates": [
     {
      "start": "2027-04-24T20:00:00-04:00",
@@ -1285,10 +1215,7 @@
    "venue": "Moneró Café Teatro y Bar (CBA Caguas)",
    "location": "Moneró Café Teatro y Bar (CBA Caguas)",
    "category": "conciertos",
-   "tags": [
-    "teatro",
-    "deportes y más en Puerto Rico."
-   ],
+   "tags": [],
    "dates": [
     {
      "start": "2027-04-25T16:30:00-04:00",
@@ -1325,10 +1252,7 @@
    "venue": "Coliseo Roberto Clemente",
    "location": "Coliseo Roberto Clemente",
    "category": "deportes",
-   "tags": [
-    "teatro",
-    "deportes y más en Puerto Rico."
-   ],
+   "tags": [],
    "dates": [],
    "next": null,
    "date_count": 0,
@@ -1360,10 +1284,7 @@
    "venue": "Online venue",
    "location": "Streaming en línea · 2 shows",
    "category": "comedia",
-   "tags": [
-    "teatro",
-    "deportes y más en Puerto Rico."
-   ],
+   "tags": [],
    "dates": [],
    "next": null,
    "date_count": 0,
@@ -1433,10 +1354,7 @@
    "venue": "Online venue",
    "location": "Streaming en línea",
    "category": "comedia",
-   "tags": [
-    "teatro",
-    "deportes y más en Puerto Rico."
-   ],
+   "tags": [],
    "dates": [],
    "next": null,
    "date_count": 0,
