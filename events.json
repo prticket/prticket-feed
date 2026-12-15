@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T03:56:10-04:00",
+ "generated_at": "2026-12-15T01:10:00-04:00",
  "source": "https://boletos.prticket.com/events/es/frontpage",
  "categories": [
   {
@@ -36,47 +36,6 @@
   }
  ],
  "events": [
-  {
-   "slug": "nochesdeimpro",
-   "id": "190",
-   "title": "Noches de Impro",
-   "venue": "Café Teatro El Shorty",
-   "location": "Café Teatro El Shorty",
-   "category": "comedia",
-   "tags": [
-    "Teatro",
-    "Comedia",
-    "El Shorty"
-   ],
-   "dates": [
-    {
-     "start": "2026-12-14T20:00:00-04:00",
-     "has_time": true
-    }
-   ],
-   "next": "2026-12-14T20:00:00-04:00",
-   "date_count": 4,
-   "recurring": null,
-   "ongoing": null,
-   "price_from": 18.0,
-   "price_label": "$18",
-   "fees_extra": true,
-   "status": "on_sale",
-   "min_age": 18,
-   "featured": false,
-   "kids": false,
-   "badge": null,
-   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/190/m_poster.jpg",
-   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/190/m_banner.jpg",
-   "url": "https://boletos.prticket.com/events/es/nochesdeimpro",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=190",
-   "address": {
-    "venue": "Café Teatro El Shorty",
-    "street": "#607 Calle del Parque",
-    "locality": "Santurce",
-    "region": "San Juan"
-   }
-  },
   {
    "slug": "lunayvecky",
    "id": "2529",
@@ -163,7 +122,7 @@
   },
   {
    "slug": "musicos-ambulantes",
-   "id": null,
+   "id": "2498",
    "title": "Los Músicos Ambulantes",
    "venue": "Abracadabra Counter Cafe",
    "location": "Abracadabra Counter Cafe",
@@ -176,10 +135,34 @@
     {
      "start": "2026-12-16T19:00:00-04:00",
      "has_time": true
+    },
+    {
+     "start": "2027-01-28T20:00:00-04:00",
+     "has_time": true
+    },
+    {
+     "start": "2027-01-29T20:00:00-04:00",
+     "has_time": true
+    },
+    {
+     "start": "2027-01-30T20:00:00-04:00",
+     "has_time": true
+    },
+    {
+     "start": "2027-02-04T20:00:00-04:00",
+     "has_time": true
+    },
+    {
+     "start": "2027-02-05T20:00:00-04:00",
+     "has_time": true
+    },
+    {
+     "start": "2027-02-06T20:00:00-04:00",
+     "has_time": true
     }
    ],
    "next": "2026-12-16T19:00:00-04:00",
-   "date_count": 1,
+   "date_count": 7,
    "recurring": null,
    "ongoing": null,
    "price_from": 25.0,
@@ -193,7 +176,7 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2498/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2498/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/musicos-ambulantes",
-   "buy_url": "https://boletos.prticket.com/events/es/musicos-ambulantes",
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2498",
    "address": {
     "venue": "Abracadabra Counter Cafe",
     "street": "1651 Av. Maniel Fernández Juncos Santurce",
@@ -203,7 +186,7 @@
   },
   {
    "slug": "mauro",
-   "id": "2531",
+   "id": null,
    "title": "Mauro Live Session",
    "venue": "Abracadabra Counter Cafe",
    "location": "Abracadabra Counter Cafe",
@@ -225,7 +208,7 @@
    "price_from": 15.0,
    "price_label": "$15",
    "fees_extra": true,
-   "status": "on_sale",
+   "status": "coming_soon",
    "min_age": null,
    "featured": false,
    "kids": false,
@@ -233,7 +216,7 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2531/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2531/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/mauro",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2531",
+   "buy_url": "https://boletos.prticket.com/events/es/mauro",
    "address": {
     "venue": "Abracadabra Counter Cafe",
     "street": "1651 Av. Maniel Fernández Juncos Santurce",
@@ -918,6 +901,46 @@
     "street": "Calle Fortaleza, C. de la Fortaleza",
     "locality": "San Juan",
     "region": "Puerto Rico"
+   }
+  },
+  {
+   "slug": "noche-erotik",
+   "id": null,
+   "title": "Noche Erotik",
+   "venue": "Abracadabra Counter Cafe",
+   "location": "Abracadabra Counter Cafe",
+   "category": "deportes",
+   "tags": [
+    "teatro",
+    "deportes y más en Puerto Rico."
+   ],
+   "dates": [
+    {
+     "start": "2027-02-20T19:00:00-04:00",
+     "has_time": true
+    }
+   ],
+   "next": "2027-02-20T19:00:00-04:00",
+   "date_count": 1,
+   "recurring": null,
+   "ongoing": null,
+   "price_from": 15.0,
+   "price_label": "$15",
+   "fees_extra": true,
+   "status": "coming_soon",
+   "min_age": null,
+   "featured": false,
+   "kids": false,
+   "badge": null,
+   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2534/m_poster.jpg",
+   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2534/m_banner.jpg",
+   "url": "https://boletos.prticket.com/events/es/noche-erotik",
+   "buy_url": "https://boletos.prticket.com/events/es/noche-erotik",
+   "address": {
+    "venue": "Abracadabra Counter Cafe",
+    "street": "1651 Av. Maniel Fernández Juncos Santurce",
+    "locality": "San Juan",
+    "region": "San Juan"
    }
   },
   {

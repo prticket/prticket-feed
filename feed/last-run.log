@@ -1,11 +1,10 @@
 Front page had no event links: 326867 chars, title='PRticket.com | Boletos para conciertos, teatro, deportes y m&aacute;s en Puerto ', '/events/' x258, sample hrefs=['https://boletos.prticket.com/events/es/frontpage', 'https://boletos.prticket.com/events/en/frontpage', 'https://boletos.prticket.com/events/es/frontpage', 'https://dgxrvn37x26wa.cloudfront.net/events/empresa/4/icons/canal/7/favicon-180x180.png', 'https://dgxrvn37x26wa.cloudfront.net/events/empresa/4/icons/canal/7/favicon-16x16.png'], blocked-page markers=['captcha']
 Using palco4's search-engine event list instead: 36 events
 Wrote 36 events to events.json (36 links on the front page)
-  comedia     2026-12-14T20:00     $18  on_sale     Noches de Impro  [nochesdeimpro]
   deportes    2026-12-15T00:00     $20  on_sale     Luna y Vecky - Desconcierto  [lunayvecky]
   comedia     2026-12-15T19:00     $15  on_sale     Hazme Café  [hazme-cafe]
   teatro      2026-12-16T19:00     $25  on_sale     Los Músicos Ambulantes  [musicos-ambulantes]
-  deportes    2026-12-17T20:00     $15  on_sale     Mauro Live Session  [mauro]
+  deportes    2026-12-17T20:00     $15  coming_soon Mauro Live Session  [mauro]
   conciertos  2026-12-18T20:00     $20  on_sale     EntreLAZOS  [entrelazos-concierto]
   deportes    2026-12-19T19:00     $12  on_sale     Cangrejeros de Santurce 2026  [cangrejeros26]
   comedia     2026-12-19T20:00     $30  on_sale     Supernatural  [supernatural]
@@ -22,6 +21,7 @@ Wrote 36 events to events.json (36 links on the front page)
   teatro      2027-01-30T19:00     $20  on_sale     Trolls Jr The Musical  [trolls]
   comedia     2027-02-12T20:00     $25  on_sale     Noches de Impro - En la Montaña  [ndi-morovis]
   comedia     2027-02-13T20:00     $35  on_sale     Deps en vivo con Manolo Ramos y Judy Buendia  [deps]
+  deportes    2027-02-20T19:00     $15  coming_soon Noche Erotik  [noche-erotik]
   teatro      2027-02-20T20:30     $20  on_sale     Reynold Alexander: ¿Quién mató a René Monclova?  [quien-mato-a-rene]
   festivales  2027-02-27T10:00     $10  on_sale     Winter Clash 2027  [winterclash2027]
   deportes    2027-03-06T17:00     $15  coming_soon iTF es la Pelea - Morovis.  [itf-morovis]
