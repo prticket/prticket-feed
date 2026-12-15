@@ -16,6 +16,7 @@
 
  "rocky-horror":             {"category": "teatro"},
  "musicos-ambulantes":       {"category": "teatro", "badge": "Musical"},
+ "lunayvecky":               {"category": "comedia"},
  "trolls":                   {"category": "teatro", "badge": "Musical", "kids": true},
  "primavera":                {"category": "teatro", "price_from": 0},
  "quien-mato-a-rene":        {"category": "teatro", "title": "Reynold Alexander: ¿Quién mató a René Monclova?", "location": "Teatro Yagüez, Mayagüez · Teatro Tapia, San Juan"},

@@ -676,6 +676,25 @@ def main(argv=None) -> int:
             print("  - " + p, file=sys.stderr)
         return 1
 
+    # palco4 sometimes fills every event's keywords with site-wide words
+    # ("teatro, deportes y más en Puerto Rico."). A tag on most events says
+    # nothing about any one of them: drop it and sort again by the rest.
+    pool = events + cancelled
+    if len(pool) >= 6:
+        counts: dict[str, int] = {}
+        for e in pool:
+            for t in set(e["tags"]):
+                counts[t] = counts.get(t, 0) + 1
+        generic = {t for t, n in counts.items() if n >= 0.6 * len(pool)}
+        if generic:
+            print("Ignoring site-wide tags: " + ", ".join(sorted(generic)))
+            for e in pool:
+                e["tags"] = [t for t in e["tags"] if t not in generic]
+                ov = overrides.get(e["slug"], {})
+                if not ov.get("category"):
+                    e["category"] = classify(e["tags"], e["title"], e.get("venue") or "")
+                    e["kids"] = bool(ov.get("kids", e["category"] == "familia"))
+
     # Dated events by next date; open-ended listings (park entry, rentals, passes) last.
     events.sort(key=lambda e: (e["next"] or "9999", e["title"]))
     cancelled.sort(key=lambda e: (e["next"], e["title"]))
