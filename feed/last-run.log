@@ -2,7 +2,6 @@ Front page had no event links: 326970 chars, title='PRticket.com | Boletos para 
 Using palco4's search-engine event list instead: 36 events
 Ignoring site-wide tags: deportes y más en Puerto Rico., teatro
 Wrote 36 events to events.json (36 links on the front page)
-  comedia     2026-12-15T00:00     $20  on_sale     Luna y Vecky - Desconcierto  [lunayvecky]
   comedia     2026-12-15T19:00     $15  on_sale     Hazme Café  [hazme-cafe]
   teatro      2026-12-16T19:00     $25  on_sale     Los Músicos Ambulantes  [musicos-ambulantes]
   conciertos  2026-12-17T20:00     $15  coming_soon Mauro Live Session  [mauro]
@@ -19,6 +18,7 @@ Wrote 36 events to events.json (36 links on the front page)
   festivales  2027-01-16T00:00       -  on_sale     Make This Happen  [makethishappen]
   teatro      2027-01-22T19:00  Gratis  sold_out    Primavera : Dianne de Jesús  [primavera]
   otros       2027-01-23T20:00     $12  coming_soon DRAGACADABRA :POPSTARS  [dragacadabra]
+  comedia     2027-01-28T00:00     $20  on_sale     Luna y Vecky - Desconcierto  [lunayvecky]
   teatro      2027-01-30T19:00     $20  on_sale     Trolls Jr The Musical  [trolls]
   comedia     2027-02-12T20:00     $25  on_sale     Noches de Impro - En la Montaña  [ndi-morovis]
   comedia     2027-02-13T20:00     $35  on_sale     Deps en vivo con Manolo Ramos y Judy Buendia  [deps]

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T12:03:16-04:00",
+ "generated_at": "2026-12-15T12:30:12-04:00",
  "source": "https://boletos.prticket.com/events/es/frontpage",
  "categories": [
   {
@@ -36,49 +36,6 @@
   }
  ],
  "events": [
-  {
-   "slug": "lunayvecky",
-   "id": "2529",
-   "title": "Luna y Vecky - Desconcierto",
-   "venue": "Café Teatro El Shorty",
-   "location": "Café Teatro El Shorty",
-   "category": "comedia",
-   "tags": [
-    "Teatro"
-   ],
-   "dates": [
-    {
-     "start": "2026-12-15T00:00:00-04:00",
-     "has_time": false
-    },
-    {
-     "start": "2027-01-28T00:00:00-04:00",
-     "has_time": false
-    }
-   ],
-   "next": "2026-12-15T00:00:00-04:00",
-   "date_count": 2,
-   "recurring": null,
-   "ongoing": null,
-   "price_from": 20.0,
-   "price_label": "$20",
-   "fees_extra": true,
-   "status": "on_sale",
-   "min_age": null,
-   "featured": false,
-   "kids": false,
-   "badge": null,
-   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/2529/m_poster.jpg",
-   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/2529/m_banner.jpg",
-   "url": "https://boletos.prticket.com/events/es/lunayvecky",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2529",
-   "address": {
-    "venue": "Café Teatro El Shorty",
-    "street": "#607 Calle del Parque",
-    "locality": "Santurce",
-    "region": "San Juan"
-   }
-  },
   {
    "slug": "hazme-cafe",
    "id": null,
@@ -736,6 +693,89 @@
     "venue": "Abracadabra Counter Cafe",
     "street": "1651 Av. Maniel Fernández Juncos Santurce",
     "locality": "San Juan",
+    "region": "San Juan"
+   }
+  },
+  {
+   "slug": "lunayvecky",
+   "id": "2529",
+   "title": "Luna y Vecky - Desconcierto",
+   "venue": "Café Teatro El Shorty",
+   "location": "Café Teatro El Shorty",
+   "category": "comedia",
+   "tags": [
+    "Teatro"
+   ],
+   "dates": [
+    {
+     "start": "2027-01-28T00:00:00-04:00",
+     "has_time": false
+    },
+    {
+     "start": "2027-01-29T00:00:00-04:00",
+     "has_time": false
+    },
+    {
+     "start": "2027-01-30T00:00:00-04:00",
+     "has_time": false
+    },
+    {
+     "start": "2027-01-31T00:00:00-04:00",
+     "has_time": false
+    },
+    {
+     "start": "2027-02-04T00:00:00-04:00",
+     "has_time": false
+    },
+    {
+     "start": "2027-02-05T00:00:00-04:00",
+     "has_time": false
+    },
+    {
+     "start": "2027-02-06T00:00:00-04:00",
+     "has_time": false
+    },
+    {
+     "start": "2027-02-07T00:00:00-04:00",
+     "has_time": false
+    },
+    {
+     "start": "2027-02-11T00:00:00-04:00",
+     "has_time": false
+    },
+    {
+     "start": "2027-02-12T00:00:00-04:00",
+     "has_time": false
+    },
+    {
+     "start": "2027-02-13T00:00:00-04:00",
+     "has_time": false
+    },
+    {
+     "start": "2027-02-14T00:00:00-04:00",
+     "has_time": false
+    }
+   ],
+   "next": "2027-01-28T00:00:00-04:00",
+   "date_count": null,
+   "recurring": "Jue a dom",
+   "ongoing": null,
+   "price_from": 20.0,
+   "price_label": "$20",
+   "fees_extra": true,
+   "status": "on_sale",
+   "min_age": null,
+   "featured": false,
+   "kids": false,
+   "badge": null,
+   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/2529/m_poster.jpg",
+   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/2529/m_banner.jpg",
+   "url": "https://boletos.prticket.com/events/es/lunayvecky",
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2529",
+   "address": {
+    "venue": "Café Teatro El Shorty",
+    "street": "#607 Calle del Parque",
+    "locality": "Santurce",
     "region": "San Juan"
    }
   },
