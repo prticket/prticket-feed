@@ -16,7 +16,7 @@
 
  "rocky-horror":             {"category": "teatro"},
  "musicos-ambulantes":       {"category": "teatro", "badge": "Musical"},
- "lunayvecky":               {"category": "comedia"},
+ "lunayvecky":               {"category": "comedia", "recurring_label": "Jue a dom", "dates": ["2027-01-28T00:00", "2027-01-29T00:00", "2027-01-30T00:00", "2027-01-31T00:00", "2027-02-04T00:00", "2027-02-05T00:00", "2027-02-06T00:00", "2027-02-07T00:00", "2027-02-11T00:00", "2027-02-12T00:00", "2027-02-13T00:00", "2027-02-14T00:00"]},
  "trolls":                   {"category": "teatro", "badge": "Musical", "kids": true},
  "primavera":                {"category": "teatro", "price_from": 0},
  "quien-mato-a-rene":        {"category": "teatro", "title": "Reynold Alexander: ¿Quién mató a René Monclova?", "location": "Teatro Yagüez, Mayagüez · Teatro Tapia, San Juan"},
