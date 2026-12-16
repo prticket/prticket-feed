@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T08:27:09-04:00",
+ "generated_at": "2026-12-16T17:45:21-04:00",
  "source": "https://boletos.prticket.com/events/es/frontpage",
  "categories": [
   {
@@ -99,7 +99,7 @@
   },
   {
    "slug": "entrelazos-concierto",
-   "id": "2503",
+   "id": null,
    "title": "EntreLAZOS",
    "venue": "Abracadabra Counter Cafe",
    "location": "Abracadabra Counter Cafe",
@@ -126,7 +126,7 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2503/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2503/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/entrelazos-concierto",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2503",
+   "buy_url": "https://boletos.prticket.com/events/es/entrelazos-concierto",
    "address": {
     "venue": "Abracadabra Counter Cafe",
     "street": "1651 Av. Maniel Fernández Juncos Santurce",
@@ -206,7 +206,7 @@
     }
    ],
    "next": "2026-12-19T20:00:00-04:00",
-   "date_count": 3,
+   "date_count": 1,
    "recurring": null,
    "ongoing": null,
    "price_from": 30.0,
@@ -478,7 +478,7 @@
      "has_time": true
     },
     {
-     "start": "2027-01-10T21:00:00-04:00",
+     "start": "2027-01-10T09:00:00-04:00",
      "has_time": true
     }
    ],
@@ -723,8 +723,8 @@
    "date_count": null,
    "recurring": "Jue a dom",
    "ongoing": null,
-   "price_from": 20.0,
-   "price_label": "$20",
+   "price_from": 25.0,
+   "price_label": "$25",
    "fees_extra": true,
    "status": "on_sale",
    "min_age": null,
@@ -1176,7 +1176,7 @@
   },
   {
    "slug": "sound-magic",
-   "id": null,
+   "id": "2530",
    "title": "The Sound of Magic",
    "venue": "Teatro Tapia, Viejo San Juan",
    "location": "Teatro Tapia, Viejo San Juan",
@@ -1195,7 +1195,7 @@
    "price_from": 21.0,
    "price_label": "$21",
    "fees_extra": true,
-   "status": "coming_soon",
+   "status": "on_sale",
    "min_age": null,
    "featured": false,
    "kids": false,
@@ -1203,7 +1203,7 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/36/2530/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/36/2530/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/sound-magic",
-   "buy_url": "https://boletos.prticket.com/events/es/sound-magic",
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2530",
    "address": {
     "venue": "Teatro Tapia, Viejo San Juan",
     "street": "Calle Fortaleza, C. de la Fortaleza",
