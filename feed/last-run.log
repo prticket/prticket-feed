@@ -1,8 +1,7 @@
 Front page had no event links: 326970 chars, title='PRticket.com | Boletos para conciertos, teatro, deportes y m&aacute;s en Puerto ', '/events/' x258, sample hrefs=['https://boletos.prticket.com/events/es/frontpage', 'https://boletos.prticket.com/events/en/frontpage', 'https://boletos.prticket.com/events/es/frontpage', 'https://dgxrvn37x26wa.cloudfront.net/events/empresa/4/icons/canal/7/favicon-180x180.png', 'https://dgxrvn37x26wa.cloudfront.net/events/empresa/4/icons/canal/7/favicon-16x16.png'], blocked-page markers=['captcha']
-Using palco4's search-engine event list instead: 36 events
+Using palco4's search-engine event list instead: 35 events
 Ignoring site-wide tags: deportes y más en Puerto Rico., teatro
-Wrote 36 events to events.json (36 links on the front page)
-  comedia     2026-12-15T19:00     $15  on_sale     Hazme Café  [hazme-cafe]
+Wrote 35 events to events.json (35 links on the front page)
   teatro      2026-12-16T19:00     $25  on_sale     Los Músicos Ambulantes  [musicos-ambulantes]
   conciertos  2026-12-18T20:00     $20  on_sale     EntreLAZOS  [entrelazos-concierto]
   deportes    2026-12-19T19:00     $12  on_sale     Cangrejeros de Santurce 2026  [cangrejeros26]

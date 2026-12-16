@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T21:13:02-04:00",
+ "generated_at": "2026-12-16T08:27:09-04:00",
  "source": "https://boletos.prticket.com/events/es/frontpage",
  "categories": [
   {
@@ -36,43 +36,6 @@
   }
  ],
  "events": [
-  {
-   "slug": "hazme-cafe",
-   "id": null,
-   "title": "Hazme Café",
-   "venue": "Café Teatro El Shorty",
-   "location": "Café Teatro El Shorty",
-   "category": "comedia",
-   "tags": [],
-   "dates": [
-    {
-     "start": "2026-12-15T19:00:00-04:00",
-     "has_time": true
-    }
-   ],
-   "next": "2026-12-15T19:00:00-04:00",
-   "date_count": 1,
-   "recurring": null,
-   "ongoing": null,
-   "price_from": 15.0,
-   "price_label": "$15",
-   "fees_extra": false,
-   "status": "on_sale",
-   "min_age": null,
-   "featured": false,
-   "kids": false,
-   "badge": null,
-   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/2501/m_poster.jpg",
-   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/2501/m_banner.jpg",
-   "url": "https://boletos.prticket.com/events/es/hazme-cafe",
-   "buy_url": "https://boletos.prticket.com/events/es/hazme-cafe",
-   "address": {
-    "venue": "Café Teatro El Shorty",
-    "street": "#607 Calle del Parque",
-    "locality": "Santurce",
-    "region": "San Juan"
-   }
-  },
   {
    "slug": "musicos-ambulantes",
    "id": "2498",
