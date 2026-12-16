@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T12:30:12-04:00",
+ "generated_at": "2026-12-15T21:13:02-04:00",
  "source": "https://boletos.prticket.com/events/es/frontpage",
  "categories": [
   {
@@ -127,43 +127,6 @@
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2498/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/musicos-ambulantes",
    "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2498",
-   "address": {
-    "venue": "Abracadabra Counter Cafe",
-    "street": "1651 Av. Maniel Fernández Juncos Santurce",
-    "locality": "San Juan",
-    "region": "San Juan"
-   }
-  },
-  {
-   "slug": "mauro",
-   "id": null,
-   "title": "Mauro Live Session",
-   "venue": "Abracadabra Counter Cafe",
-   "location": "Abracadabra Counter Cafe",
-   "category": "conciertos",
-   "tags": [],
-   "dates": [
-    {
-     "start": "2026-12-17T20:00:00-04:00",
-     "has_time": true
-    }
-   ],
-   "next": "2026-12-17T20:00:00-04:00",
-   "date_count": 1,
-   "recurring": null,
-   "ongoing": null,
-   "price_from": 15.0,
-   "price_label": "$15",
-   "fees_extra": true,
-   "status": "coming_soon",
-   "min_age": null,
-   "featured": false,
-   "kids": false,
-   "badge": null,
-   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2531/m_poster.jpg",
-   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2531/m_banner.jpg",
-   "url": "https://boletos.prticket.com/events/es/mauro",
-   "buy_url": "https://boletos.prticket.com/events/es/mauro",
    "address": {
     "venue": "Abracadabra Counter Cafe",
     "street": "1651 Av. Maniel Fernández Juncos Santurce",
@@ -580,6 +543,43 @@
    }
   },
   {
+   "slug": "mauro",
+   "id": null,
+   "title": "Mauro Live Session",
+   "venue": "Abracadabra Counter Cafe",
+   "location": "Abracadabra Counter Cafe",
+   "category": "conciertos",
+   "tags": [],
+   "dates": [
+    {
+     "start": "2027-01-09T20:00:00-04:00",
+     "has_time": true
+    }
+   ],
+   "next": "2027-01-09T20:00:00-04:00",
+   "date_count": 1,
+   "recurring": null,
+   "ongoing": null,
+   "price_from": 15.0,
+   "price_label": "$15",
+   "fees_extra": true,
+   "status": "coming_soon",
+   "min_age": null,
+   "featured": false,
+   "kids": false,
+   "badge": null,
+   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2531/m_poster.jpg",
+   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2531/m_banner.jpg",
+   "url": "https://boletos.prticket.com/events/es/mauro",
+   "buy_url": "https://boletos.prticket.com/events/es/mauro",
+   "address": {
+    "venue": "Abracadabra Counter Cafe",
+    "street": "1651 Av. Maniel Fernández Juncos Santurce",
+    "locality": "San Juan",
+    "region": "San Juan"
+   }
+  },
+  {
    "slug": "makethishappen",
    "id": "2170",
    "title": "Make This Happen",
@@ -659,7 +659,7 @@
   },
   {
    "slug": "dragacadabra",
-   "id": null,
+   "id": "2122",
    "title": "DRAGACADABRA :POPSTARS",
    "venue": "Abracadabra Counter Cafe",
    "location": "Abracadabra Counter Cafe",
@@ -680,7 +680,7 @@
    "price_from": 12.0,
    "price_label": "$12",
    "fees_extra": true,
-   "status": "coming_soon",
+   "status": "on_sale",
    "min_age": null,
    "featured": false,
    "kids": false,
@@ -688,7 +688,7 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2122/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2122/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/dragacadabra",
-   "buy_url": "https://boletos.prticket.com/events/es/dragacadabra",
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2122",
    "address": {
     "venue": "Abracadabra Counter Cafe",
     "street": "1651 Av. Maniel Fernández Juncos Santurce",
