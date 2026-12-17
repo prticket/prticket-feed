@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T17:45:21-04:00",
+ "generated_at": "2026-12-16T22:26:41-04:00",
  "source": "https://boletos.prticket.com/events/es/frontpage",
  "categories": [
   {
@@ -36,67 +36,6 @@
   }
  ],
  "events": [
-  {
-   "slug": "musicos-ambulantes",
-   "id": "2498",
-   "title": "Los Músicos Ambulantes",
-   "venue": "Abracadabra Counter Cafe",
-   "location": "Abracadabra Counter Cafe",
-   "category": "teatro",
-   "tags": [],
-   "dates": [
-    {
-     "start": "2026-12-16T19:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2027-01-28T20:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2027-01-29T20:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2027-01-30T20:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2027-02-04T20:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2027-02-05T20:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2027-02-06T20:00:00-04:00",
-     "has_time": true
-    }
-   ],
-   "next": "2026-12-16T19:00:00-04:00",
-   "date_count": 7,
-   "recurring": null,
-   "ongoing": null,
-   "price_from": 25.0,
-   "price_label": "$25",
-   "fees_extra": true,
-   "status": "on_sale",
-   "min_age": null,
-   "featured": false,
-   "kids": false,
-   "badge": "Musical",
-   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2498/m_poster.jpg",
-   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2498/m_banner.jpg",
-   "url": "https://boletos.prticket.com/events/es/musicos-ambulantes",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2498",
-   "address": {
-    "venue": "Abracadabra Counter Cafe",
-    "street": "1651 Av. Maniel Fernández Juncos Santurce",
-    "locality": "San Juan",
-    "region": "San Juan"
-   }
-  },
   {
    "slug": "entrelazos-concierto",
    "id": null,
@@ -739,6 +678,63 @@
     "venue": "Café Teatro El Shorty",
     "street": "#607 Calle del Parque",
     "locality": "Santurce",
+    "region": "San Juan"
+   }
+  },
+  {
+   "slug": "musicos-ambulantes",
+   "id": "2498",
+   "title": "Los Músicos Ambulantes",
+   "venue": "Abracadabra Counter Cafe",
+   "location": "Abracadabra Counter Cafe",
+   "category": "teatro",
+   "tags": [],
+   "dates": [
+    {
+     "start": "2027-01-28T20:00:00-04:00",
+     "has_time": true
+    },
+    {
+     "start": "2027-01-29T20:00:00-04:00",
+     "has_time": true
+    },
+    {
+     "start": "2027-01-30T20:00:00-04:00",
+     "has_time": true
+    },
+    {
+     "start": "2027-02-04T20:00:00-04:00",
+     "has_time": true
+    },
+    {
+     "start": "2027-02-05T20:00:00-04:00",
+     "has_time": true
+    },
+    {
+     "start": "2027-02-06T20:00:00-04:00",
+     "has_time": true
+    }
+   ],
+   "next": "2027-01-28T20:00:00-04:00",
+   "date_count": 7,
+   "recurring": null,
+   "ongoing": null,
+   "price_from": 25.0,
+   "price_label": "$25",
+   "fees_extra": true,
+   "status": "on_sale",
+   "min_age": null,
+   "featured": false,
+   "kids": false,
+   "badge": "Musical",
+   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2498/m_poster.jpg",
+   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2498/m_banner.jpg",
+   "url": "https://boletos.prticket.com/events/es/musicos-ambulantes",
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2498",
+   "address": {
+    "venue": "Abracadabra Counter Cafe",
+    "street": "1651 Av. Maniel Fernández Juncos Santurce",
+    "locality": "San Juan",
     "region": "San Juan"
    }
   },
