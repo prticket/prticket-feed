@@ -1,4 +1,4 @@
-Front page had no event links: 326970 chars, title='PRticket.com | Boletos para conciertos, teatro, deportes y m&aacute;s en Puerto ', '/events/' x258, sample hrefs=['https://boletos.prticket.com/events/es/frontpage', 'https://boletos.prticket.com/events/en/frontpage', 'https://boletos.prticket.com/events/es/frontpage', 'https://dgxrvn37x26wa.cloudfront.net/events/empresa/4/icons/canal/7/favicon-180x180.png', 'https://dgxrvn37x26wa.cloudfront.net/events/empresa/4/icons/canal/7/favicon-16x16.png'], blocked-page markers=['captcha']
+Front page had no event links: 326940 chars, title='PRticket.com | Boletos para conciertos, teatro, deportes y m&aacute;s en Puerto ', '/events/' x258, sample hrefs=['https://boletos.prticket.com/events/es/frontpage', 'https://boletos.prticket.com/events/en/frontpage', 'https://boletos.prticket.com/events/es/frontpage', 'https://dgxrvn37x26wa.cloudfront.net/events/empresa/4/icons/canal/7/favicon-180x180.png', 'https://dgxrvn37x26wa.cloudfront.net/events/empresa/4/icons/canal/7/favicon-16x16.png'], blocked-page markers=['captcha']
 Using palco4's search-engine event list instead: 35 events
 Ignoring site-wide tags: deportes y más en Puerto Rico., teatro
 Wrote 35 events to events.json (35 links on the front page)
@@ -12,7 +12,7 @@ Wrote 35 events to events.json (35 links on the front page)
   conciertos  2026-12-31T22:00     $95  on_sale     Bubbles 2027 - New Year's Eve Party  [bubbles2027]
   conciertos  2027-01-05T19:30     $30  coming_soon Tradicional Baile de la Víspera de Reyes  [tradicionalbailedelavisperadereyes]
   festivales  2027-01-09T09:00     $25  on_sale     Puerto Rico Sekaiju Con  [puertoricosekaijucon]
-  conciertos  2027-01-09T20:00     $15  coming_soon Mauro Live Session  [mauro]
+  conciertos  2027-01-09T20:00     $15  on_sale     Mauro Live Session  [mauro]
   festivales  2027-01-16T00:00       -  on_sale     Make This Happen  [makethishappen]
   teatro      2027-01-22T19:00  Gratis  sold_out    Primavera : Dianne de Jesús  [primavera]
   otros       2027-01-23T20:00     $12  on_sale     DRAGACADABRA :POPSTARS  [dragacadabra]

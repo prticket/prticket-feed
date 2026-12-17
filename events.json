@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T22:26:41-04:00",
+ "generated_at": "2026-12-17T17:15:23-04:00",
  "source": "https://boletos.prticket.com/events/es/frontpage",
  "categories": [
   {
@@ -446,7 +446,7 @@
   },
   {
    "slug": "mauro",
-   "id": null,
+   "id": "2531",
    "title": "Mauro Live Session",
    "venue": "Abracadabra Counter Cafe",
    "location": "Abracadabra Counter Cafe",
@@ -465,7 +465,7 @@
    "price_from": 15.0,
    "price_label": "$15",
    "fees_extra": true,
-   "status": "coming_soon",
+   "status": "on_sale",
    "min_age": null,
    "featured": false,
    "kids": false,
@@ -473,7 +473,7 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2531/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2531/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/mauro",
-   "buy_url": "https://boletos.prticket.com/events/es/mauro",
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2531",
    "address": {
     "venue": "Abracadabra Counter Cafe",
     "street": "1651 Av. Maniel Fernández Juncos Santurce",
