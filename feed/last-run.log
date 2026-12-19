@@ -1,8 +1,7 @@
 Front page had no event links: 326940 chars, title='PRticket.com | Boletos para conciertos, teatro, deportes y m&aacute;s en Puerto ', '/events/' x258, sample hrefs=['https://boletos.prticket.com/events/es/frontpage', 'https://boletos.prticket.com/events/en/frontpage', 'https://boletos.prticket.com/events/es/frontpage', 'https://dgxrvn37x26wa.cloudfront.net/events/empresa/4/icons/canal/7/favicon-180x180.png', 'https://dgxrvn37x26wa.cloudfront.net/events/empresa/4/icons/canal/7/favicon-16x16.png'], blocked-page markers=['captcha']
-Using palco4's search-engine event list instead: 35 events
+Using palco4's search-engine event list instead: 34 events
 Ignoring site-wide tags: deportes y más en Puerto Rico., teatro
-Wrote 35 events to events.json (35 links on the front page)
-  conciertos  2026-12-18T20:00     $20  on_sale     EntreLAZOS  [entrelazos-concierto]
+Wrote 34 events to events.json (34 links on the front page)
   deportes    2026-12-19T19:00     $12  on_sale     Cangrejeros de Santurce 2026  [cangrejeros26]
   comedia     2026-12-19T20:00     $30  on_sale     Supernatural  [supernatural]
   otros       2026-12-19T23:00     $20  on_sale     Arcángel : Official Concert After Party  [arcangel-afterparty]

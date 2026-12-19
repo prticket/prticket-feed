@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T02:36:40-04:00",
+ "generated_at": "2026-12-18T22:12:12-04:00",
  "source": "https://boletos.prticket.com/events/es/frontpage",
  "categories": [
   {
@@ -36,43 +36,6 @@
   }
  ],
  "events": [
-  {
-   "slug": "entrelazos-concierto",
-   "id": null,
-   "title": "EntreLAZOS",
-   "venue": "Abracadabra Counter Cafe",
-   "location": "Abracadabra Counter Cafe",
-   "category": "conciertos",
-   "tags": [],
-   "dates": [
-    {
-     "start": "2026-12-18T20:00:00-04:00",
-     "has_time": true
-    }
-   ],
-   "next": "2026-12-18T20:00:00-04:00",
-   "date_count": 1,
-   "recurring": null,
-   "ongoing": null,
-   "price_from": 20.0,
-   "price_label": "$20",
-   "fees_extra": true,
-   "status": "on_sale",
-   "min_age": null,
-   "featured": false,
-   "kids": false,
-   "badge": null,
-   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2503/m_poster.jpg",
-   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2503/m_banner.jpg",
-   "url": "https://boletos.prticket.com/events/es/entrelazos-concierto",
-   "buy_url": "https://boletos.prticket.com/events/es/entrelazos-concierto",
-   "address": {
-    "venue": "Abracadabra Counter Cafe",
-    "street": "1651 Av. Maniel Fernández Juncos Santurce",
-    "locality": "San Juan",
-    "region": "San Juan"
-   }
-  },
   {
    "slug": "cangrejeros26",
    "id": "289",
