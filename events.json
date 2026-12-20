@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T22:12:12-04:00",
+ "generated_at": "2026-12-20T02:21:20-04:00",
  "source": "https://boletos.prticket.com/events/es/frontpage",
  "categories": [
   {
@@ -37,137 +37,6 @@
  ],
  "events": [
   {
-   "slug": "cangrejeros26",
-   "id": "289",
-   "title": "Cangrejeros de Santurce 2026",
-   "venue": "Estadio Hiram Bithorn, San Juan",
-   "location": "Estadio Hiram Bithorn, San Juan",
-   "category": "deportes",
-   "tags": [
-    "Deportes",
-    "Recomendados",
-    "Recommended"
-   ],
-   "dates": [
-    {
-     "start": "2026-12-19T19:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2026-12-23T19:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2026-12-26T19:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2026-12-28T19:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2026-12-29T19:00:00-04:00",
-     "has_time": true
-    }
-   ],
-   "next": "2026-12-19T19:00:00-04:00",
-   "date_count": 16,
-   "recurring": null,
-   "ongoing": null,
-   "price_from": 12.0,
-   "price_label": "$12",
-   "fees_extra": false,
-   "status": "on_sale",
-   "min_age": null,
-   "featured": true,
-   "kids": false,
-   "badge": "Béisbol",
-   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/42/289/m_poster.jpg",
-   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/42/289/m_banner.jpg",
-   "url": "https://boletos.prticket.com/events/es/cangrejeros26",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=289",
-   "address": {
-    "venue": "Estadio Hiram Bithorn, San Juan",
-    "street": "Av. Franklin Delano Roosevelt",
-    "locality": "San Juan",
-    "region": "Puerto Rico"
-   }
-  },
-  {
-   "slug": "supernatural",
-   "id": "2483",
-   "title": "Supernatural",
-   "venue": "Multiple Locations",
-   "location": "Bambalinas, Aguada · Studio 58, Guayama · Abracadabra, San Juan",
-   "category": "comedia",
-   "tags": [],
-   "dates": [
-    {
-     "start": "2026-12-19T20:00:00-04:00",
-     "has_time": true
-    }
-   ],
-   "next": "2026-12-19T20:00:00-04:00",
-   "date_count": 1,
-   "recurring": null,
-   "ongoing": null,
-   "price_from": 30.0,
-   "price_label": "$30",
-   "fees_extra": true,
-   "status": "on_sale",
-   "min_age": null,
-   "featured": false,
-   "kids": false,
-   "badge": null,
-   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/494/2483/m_poster.jpg",
-   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/494/2483/m_banner.jpg",
-   "url": "https://boletos.prticket.com/events/es/supernatural",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2483",
-   "address": {
-    "venue": "Multiple Locations",
-    "street": ".",
-    "locality": "Mayaguez",
-    "region": "Mayaguez"
-   }
-  },
-  {
-   "slug": "arcangel-afterparty",
-   "id": "2533",
-   "title": "Arcángel : Official Concert After Party",
-   "venue": "Club Brava",
-   "location": "Club Brava",
-   "category": "otros",
-   "tags": [],
-   "dates": [
-    {
-     "start": "2026-12-19T23:00:00-04:00",
-     "has_time": true
-    }
-   ],
-   "next": "2026-12-19T23:00:00-04:00",
-   "date_count": 1,
-   "recurring": null,
-   "ongoing": null,
-   "price_from": 20.0,
-   "price_label": "$20",
-   "fees_extra": true,
-   "status": "on_sale",
-   "min_age": null,
-   "featured": false,
-   "kids": false,
-   "badge": null,
-   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/50/2533/m_poster.jpg",
-   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/50/2533/m_banner.jpg",
-   "url": "https://boletos.prticket.com/events/es/arcangel-afterparty",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2533",
-   "address": {
-    "venue": "Club Brava",
-    "street": "6063 Av. Isla Verde",
-    "locality": "Carolina",
-    "region": "Puerto Rico"
-   }
-  },
-  {
    "slug": "perreo",
    "id": "2509",
    "title": "Maximilian: Perreo Sunset · Xmas White Party",
@@ -202,6 +71,59 @@
     "street": "76 Av. Las Nereidas, Cataño, 00962",
     "locality": "Catano",
     "region": "Catano"
+   }
+  },
+  {
+   "slug": "cangrejeros26",
+   "id": "289",
+   "title": "Cangrejeros de Santurce 2026",
+   "venue": "Estadio Hiram Bithorn, San Juan",
+   "location": "Estadio Hiram Bithorn, San Juan",
+   "category": "deportes",
+   "tags": [
+    "Deportes",
+    "Recomendados",
+    "Recommended"
+   ],
+   "dates": [
+    {
+     "start": "2026-12-23T19:00:00-04:00",
+     "has_time": true
+    },
+    {
+     "start": "2026-12-26T19:00:00-04:00",
+     "has_time": true
+    },
+    {
+     "start": "2026-12-28T19:00:00-04:00",
+     "has_time": true
+    },
+    {
+     "start": "2026-12-29T19:00:00-04:00",
+     "has_time": true
+    }
+   ],
+   "next": "2026-12-23T19:00:00-04:00",
+   "date_count": 16,
+   "recurring": null,
+   "ongoing": null,
+   "price_from": 12.0,
+   "price_label": "$12",
+   "fees_extra": false,
+   "status": "on_sale",
+   "min_age": null,
+   "featured": true,
+   "kids": false,
+   "badge": "Béisbol",
+   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/42/289/m_poster.jpg",
+   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/42/289/m_banner.jpg",
+   "url": "https://boletos.prticket.com/events/es/cangrejeros26",
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=289",
+   "address": {
+    "venue": "Estadio Hiram Bithorn, San Juan",
+    "street": "Av. Franklin Delano Roosevelt",
+    "locality": "San Juan",
+    "region": "Puerto Rico"
    }
   },
   {
