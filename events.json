@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T02:21:20-04:00",
+ "generated_at": "2026-12-22T12:47:52-04:00",
  "source": "https://boletos.prticket.com/events/es/frontpage",
  "categories": [
   {
@@ -661,6 +661,43 @@
     "venue": "Teatro Tapia, Viejo San Juan",
     "street": "Calle Fortaleza, C. de la Fortaleza",
     "locality": "San Juan",
+    "region": "Puerto Rico"
+   }
+  },
+  {
+   "slug": "enamorado",
+   "id": null,
+   "title": "Enamorado de Dios",
+   "venue": "Centro de Bellas Artes de Caguas",
+   "location": "Centro de Bellas Artes de Caguas",
+   "category": "otros",
+   "tags": [],
+   "dates": [
+    {
+     "start": "2027-01-31T16:00:00-04:00",
+     "has_time": true
+    }
+   ],
+   "next": "2027-01-31T16:00:00-04:00",
+   "date_count": 1,
+   "recurring": null,
+   "ongoing": null,
+   "price_from": 45.0,
+   "price_label": "$45",
+   "fees_extra": true,
+   "status": "coming_soon",
+   "min_age": null,
+   "featured": false,
+   "kids": false,
+   "badge": null,
+   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/385/2535/m_poster.jpg",
+   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/385/2535/m_banner.jpg",
+   "url": "https://boletos.prticket.com/events/es/enamorado",
+   "buy_url": "https://boletos.prticket.com/events/es/enamorado",
+   "address": {
+    "venue": "Centro de Bellas Artes de Caguas",
+    "street": "Calle Padial, Ezq. C. Ruiz Belvis",
+    "locality": "Caguas",
     "region": "Puerto Rico"
    }
   },
