@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T13:45:52-04:00",
+ "generated_at": "2026-12-24T18:56:23-04:00",
  "source": "https://boletos.prticket.com/events/es/frontpage",
  "categories": [
   {
@@ -625,7 +625,7 @@
   },
   {
    "slug": "enamorado",
-   "id": null,
+   "id": "2535",
    "title": "Enamorado de Dios",
    "venue": "Centro de Bellas Artes de Caguas",
    "location": "Centro de Bellas Artes de Caguas",
@@ -644,7 +644,7 @@
    "price_from": 45.0,
    "price_label": "$45",
    "fees_extra": true,
-   "status": "coming_soon",
+   "status": "on_sale",
    "min_age": null,
    "featured": false,
    "kids": false,
@@ -652,7 +652,7 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/385/2535/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/385/2535/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/enamorado",
-   "buy_url": "https://boletos.prticket.com/events/es/enamorado",
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2535",
    "address": {
     "venue": "Centro de Bellas Artes de Caguas",
     "street": "Calle Padial, Ezq. C. Ruiz Belvis",
