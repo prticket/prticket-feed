@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T23:16:05-04:00",
+ "generated_at": "2026-12-24T13:45:52-04:00",
  "source": "https://boletos.prticket.com/events/es/frontpage",
  "categories": [
   {
@@ -210,7 +210,7 @@
   },
   {
    "slug": "tradicionalbailedelavisperadereyes",
-   "id": null,
+   "id": "2244",
    "title": "Tradicional Bailable Víspera de Reyes",
    "venue": "Sheraton Puerto Rico Hotel & Casino",
    "location": "Sheraton Puerto Rico Hotel & Casino",
@@ -229,7 +229,7 @@
    "price_from": 30.0,
    "price_label": "$30",
    "fees_extra": true,
-   "status": "coming_soon",
+   "status": "on_sale",
    "min_age": 18,
    "featured": false,
    "kids": false,
@@ -237,7 +237,7 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/49/2244/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/49/2244/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/tradicionalbailedelavisperadereyes",
-   "buy_url": "https://boletos.prticket.com/events/es/tradicionalbailedelavisperadereyes",
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2244",
    "address": {
     "venue": "Sheraton Puerto Rico Hotel & Casino",
     "street": "200 Convention Boulevard",
