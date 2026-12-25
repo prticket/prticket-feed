@@ -1,8 +1,8 @@
 Front page had no event links: 326940 chars, title='PRticket.com | Boletos para conciertos, teatro, deportes y m&aacute;s en Puerto ', '/events/' x258, sample hrefs=['https://boletos.prticket.com/events/es/frontpage', 'https://boletos.prticket.com/events/en/frontpage', 'https://boletos.prticket.com/events/es/frontpage', 'https://dgxrvn37x26wa.cloudfront.net/events/empresa/4/icons/canal/7/favicon-180x180.png', 'https://dgxrvn37x26wa.cloudfront.net/events/empresa/4/icons/canal/7/favicon-16x16.png'], blocked-page markers=['captcha']
 Using palco4's search-engine event list instead: 33 events
 Ignoring site-wide tags: deportes y más en Puerto Rico., teatro
-Wrote 32 events to events.json (33 links on the front page)
-  note: museo: no upcoming date found (add 'dates' or 'ongoing' in overrides.json if this is wrong)
+Wrote 33 events to events.json (33 links on the front page)
+  familia     2026-12-25T15:00       -  on_sale     Museo del Niño de Carolina + Avión  [museo]
   conciertos  2026-12-25T19:00     $30  coming_soon Tradicional Bailable de Navidad  [bailabledenavidad]
   deportes    2026-12-26T19:00     $12  on_sale     Cangrejeros de Santurce 2026  [cangrejeros26]
   comedia     2026-12-26T20:00     $25  on_sale     Kiko Blade: Cristiano a Medias  [cristiano]
@@ -16,7 +16,7 @@ Wrote 32 events to events.json (33 links on the front page)
   comedia     2027-01-28T00:00     $25  on_sale     Luna y Vecky - Desconcierto  [lunayvecky]
   teatro      2027-01-28T20:00     $25  on_sale     Los Músicos Ambulantes  [musicos-ambulantes]
   teatro      2027-01-30T19:00     $20  on_sale     Trolls Jr The Musical  [trolls]
-  otros       2027-01-31T16:00     $45  on_sale     Enamorado de Dios  [enamorado]
+  otros       2027-01-31T16:00     $45  on_sale     Enamorados de Dios  [enamorado]
   comedia     2027-02-12T20:00     $25  on_sale     Noches de Impro - En la Montaña  [ndi-morovis]
   comedia     2027-02-13T20:00     $35  on_sale     Deps en vivo con Manolo Ramos y Judy Buendia  [deps]
   otros       2027-02-20T19:00     $15  coming_soon Noche Erotik  [noche-erotik]
