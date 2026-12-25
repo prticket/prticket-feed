@@ -49,6 +49,7 @@
  "vegan-paradise":           {"category": "gastronomia"},
  "pizza-beer-26":            {"category": "gastronomia", "featured": true},
 
+ "museo":                    {"include": true, "category": "familia", "kids": true, "title": "Museo del Niño de Carolina + Avión", "location": "Museo del Niño, Carolina", "badge": "3:00 a 10:00 PM", "recurring_label": "25 al 30 dic", "dates": ["2026-12-25T15:00", "2026-12-26T15:00", "2026-12-27T15:00", "2026-12-28T15:00", "2026-12-29T15:00", "2026-12-30T15:00"]},
  "entrada":                  {"category": "familia", "title": "Parque Forestal La Marquesa", "ongoing": "Miércoles a domingo · 9:00 AM a 5:00 PM"},
  "la-marquesa2":             {"category": "familia", "title": "Gazebos y Área de Juegos", "ongoing": "Alquiler por día"},
  "la-marquesa3":             {"category": "familia", "title": "Salón de Actividades", "ongoing": "Reservaciones hasta dic 2027"}
