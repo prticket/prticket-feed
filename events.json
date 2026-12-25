@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T22:03:29-04:00",
+ "generated_at": "2026-12-25T18:56:43-04:00",
  "source": "https://boletos.prticket.com/events/es/frontpage",
  "categories": [
   {
@@ -37,66 +37,6 @@
  ],
  "events": [
   {
-   "slug": "museo",
-   "id": "2511",
-   "title": "Museo del Niño de Carolina + Avión",
-   "venue": "Museo del Niño + Avión",
-   "location": "Museo del Niño, Carolina",
-   "category": "familia",
-   "tags": [
-    "mdn",
-    "mdn2"
-   ],
-   "dates": [
-    {
-     "start": "2026-12-25T15:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2026-12-26T15:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2026-12-27T15:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2026-12-28T15:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2026-12-29T15:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2026-12-30T15:00:00-04:00",
-     "has_time": true
-    }
-   ],
-   "next": "2026-12-25T15:00:00-04:00",
-   "date_count": null,
-   "recurring": "25 al 30 dic",
-   "ongoing": null,
-   "price_from": null,
-   "price_label": null,
-   "fees_extra": false,
-   "status": "on_sale",
-   "min_age": null,
-   "featured": false,
-   "kids": true,
-   "badge": "3:00 a 10:00 PM",
-   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/81/628/2511/m_poster.jpg",
-   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/81/628/2511/m_banner.jpg",
-   "url": "https://boletos.prticket.com/events/es/museo",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2511",
-   "address": {
-    "venue": "Museo del Niño + Avión",
-    "street": "Ave. Campo Rico intersección Ave. Fidalgo Díaz",
-    "locality": "Carolina",
-    "region": "Carolina"
-   }
-  },
-  {
    "slug": "bailabledenavidad",
    "id": null,
    "title": "Tradicional Bailable de Navidad",
@@ -131,6 +71,62 @@
     "street": "200 Convention Boulevard",
     "locality": "San Juan",
     "region": "Puerto Rico"
+   }
+  },
+  {
+   "slug": "museo",
+   "id": "2511",
+   "title": "Museo del Niño de Carolina + Avión",
+   "venue": "Museo del Niño + Avión",
+   "location": "Museo del Niño, Carolina",
+   "category": "familia",
+   "tags": [
+    "mdn",
+    "mdn2"
+   ],
+   "dates": [
+    {
+     "start": "2026-12-26T15:00:00-04:00",
+     "has_time": true
+    },
+    {
+     "start": "2026-12-27T15:00:00-04:00",
+     "has_time": true
+    },
+    {
+     "start": "2026-12-28T15:00:00-04:00",
+     "has_time": true
+    },
+    {
+     "start": "2026-12-29T15:00:00-04:00",
+     "has_time": true
+    },
+    {
+     "start": "2026-12-30T15:00:00-04:00",
+     "has_time": true
+    }
+   ],
+   "next": "2026-12-26T15:00:00-04:00",
+   "date_count": null,
+   "recurring": "25 al 30 dic",
+   "ongoing": null,
+   "price_from": null,
+   "price_label": null,
+   "fees_extra": false,
+   "status": "on_sale",
+   "min_age": null,
+   "featured": false,
+   "kids": true,
+   "badge": "3:00 a 10:00 PM",
+   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/81/628/2511/m_poster.jpg",
+   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/81/628/2511/m_banner.jpg",
+   "url": "https://boletos.prticket.com/events/es/museo",
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2511",
+   "address": {
+    "venue": "Museo del Niño + Avión",
+    "street": "Ave. Campo Rico intersección Ave. Fidalgo Díaz",
+    "locality": "Carolina",
+    "region": "Carolina"
    }
   },
   {
