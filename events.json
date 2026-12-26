@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T18:56:43-04:00",
+ "generated_at": "2026-12-25T23:01:49-04:00",
  "source": "https://boletos.prticket.com/events/es/frontpage",
  "categories": [
   {
@@ -36,43 +36,6 @@
   }
  ],
  "events": [
-  {
-   "slug": "bailabledenavidad",
-   "id": null,
-   "title": "Tradicional Bailable de Navidad",
-   "venue": "Sheraton Puerto Rico Hotel & Casino",
-   "location": "Sheraton Puerto Rico Hotel & Casino",
-   "category": "conciertos",
-   "tags": [],
-   "dates": [
-    {
-     "start": "2026-12-25T19:00:00-04:00",
-     "has_time": true
-    }
-   ],
-   "next": "2026-12-25T19:00:00-04:00",
-   "date_count": 1,
-   "recurring": null,
-   "ongoing": null,
-   "price_from": 30.0,
-   "price_label": "$30",
-   "fees_extra": true,
-   "status": "coming_soon",
-   "min_age": null,
-   "featured": false,
-   "kids": false,
-   "badge": "Navidad",
-   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/49/2218/m_poster.jpg",
-   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/49/2218/m_banner.jpg",
-   "url": "https://boletos.prticket.com/events/es/bailabledenavidad",
-   "buy_url": "https://boletos.prticket.com/events/es/bailabledenavidad",
-   "address": {
-    "venue": "Sheraton Puerto Rico Hotel & Casino",
-    "street": "200 Convention Boulevard",
-    "locality": "San Juan",
-    "region": "Puerto Rico"
-   }
-  },
   {
    "slug": "museo",
    "id": "2511",
