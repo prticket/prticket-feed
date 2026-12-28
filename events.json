@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T19:55:36-04:00",
+ "generated_at": "2026-12-28T02:36:30-04:00",
  "source": "https://boletos.prticket.com/events/es/frontpage",
  "categories": [
   {
@@ -36,51 +36,6 @@
   }
  ],
  "events": [
-  {
-   "slug": "cristiano",
-   "id": "2496",
-   "title": "Kiko Blade: Cristiano a Medias",
-   "venue": "Café Teatro El Shorty",
-   "location": "Café Teatro El Shorty",
-   "category": "comedia",
-   "tags": [],
-   "dates": [
-    {
-     "start": "2026-12-27T18:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2027-01-02T20:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2027-01-03T18:00:00-04:00",
-     "has_time": true
-    }
-   ],
-   "next": "2026-12-27T18:00:00-04:00",
-   "date_count": 4,
-   "recurring": null,
-   "ongoing": null,
-   "price_from": 25.0,
-   "price_label": "$25",
-   "fees_extra": false,
-   "status": "on_sale",
-   "min_age": null,
-   "featured": false,
-   "kids": false,
-   "badge": null,
-   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/2496/m_poster.jpg",
-   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/2496/m_banner.jpg",
-   "url": "https://boletos.prticket.com/events/es/cristiano",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2496",
-   "address": {
-    "venue": "Café Teatro El Shorty",
-    "street": "#607 Calle del Parque",
-    "locality": "Santurce",
-    "region": "San Juan"
-   }
-  },
   {
    "slug": "museo",
    "id": "2511",
@@ -209,6 +164,47 @@
     "street": "6063 Av. Isla Verde",
     "locality": "Carolina",
     "region": "Puerto Rico"
+   }
+  },
+  {
+   "slug": "cristiano",
+   "id": "2496",
+   "title": "Kiko Blade: Cristiano a Medias",
+   "venue": "Café Teatro El Shorty",
+   "location": "Café Teatro El Shorty",
+   "category": "comedia",
+   "tags": [],
+   "dates": [
+    {
+     "start": "2027-01-02T20:00:00-04:00",
+     "has_time": true
+    },
+    {
+     "start": "2027-01-03T18:00:00-04:00",
+     "has_time": true
+    }
+   ],
+   "next": "2027-01-02T20:00:00-04:00",
+   "date_count": 4,
+   "recurring": null,
+   "ongoing": null,
+   "price_from": 25.0,
+   "price_label": "$25",
+   "fees_extra": false,
+   "status": "on_sale",
+   "min_age": null,
+   "featured": false,
+   "kids": false,
+   "badge": null,
+   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/2496/m_poster.jpg",
+   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/4/2496/m_banner.jpg",
+   "url": "https://boletos.prticket.com/events/es/cristiano",
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2496",
+   "address": {
+    "venue": "Café Teatro El Shorty",
+    "street": "#607 Calle del Parque",
+    "locality": "Santurce",
+    "region": "San Juan"
    }
   },
   {
