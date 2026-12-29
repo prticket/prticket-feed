@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T21:55:06-04:00",
+ "generated_at": "2026-12-29T05:37:48-04:00",
  "source": "https://boletos.prticket.com/events/es/frontpage",
  "categories": [
   {
@@ -36,51 +36,6 @@
   }
  ],
  "events": [
-  {
-   "slug": "cangrejeros26",
-   "id": "289",
-   "title": "Cangrejeros de Santurce 2026",
-   "venue": "Estadio Hiram Bithorn, San Juan",
-   "location": "Estadio Hiram Bithorn, San Juan",
-   "category": "deportes",
-   "tags": [
-    "Deportes",
-    "Recomendados",
-    "Recommended"
-   ],
-   "dates": [
-    {
-     "start": "2026-12-28T19:00:00-04:00",
-     "has_time": true
-    },
-    {
-     "start": "2026-12-29T19:00:00-04:00",
-     "has_time": true
-    }
-   ],
-   "next": "2026-12-28T19:00:00-04:00",
-   "date_count": 16,
-   "recurring": null,
-   "ongoing": null,
-   "price_from": 12.0,
-   "price_label": "$12",
-   "fees_extra": false,
-   "status": "on_sale",
-   "min_age": null,
-   "featured": true,
-   "kids": false,
-   "badge": "Béisbol",
-   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/42/289/m_poster.jpg",
-   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/42/289/m_banner.jpg",
-   "url": "https://boletos.prticket.com/events/es/cangrejeros26",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=289",
-   "address": {
-    "venue": "Estadio Hiram Bithorn, San Juan",
-    "street": "Av. Franklin Delano Roosevelt",
-    "locality": "San Juan",
-    "region": "Puerto Rico"
-   }
-  },
   {
    "slug": "museo",
    "id": "2511",
@@ -123,6 +78,47 @@
     "street": "Ave. Campo Rico intersección Ave. Fidalgo Díaz",
     "locality": "Carolina",
     "region": "Carolina"
+   }
+  },
+  {
+   "slug": "cangrejeros26",
+   "id": "289",
+   "title": "Cangrejeros de Santurce 2026",
+   "venue": "Estadio Hiram Bithorn, San Juan",
+   "location": "Estadio Hiram Bithorn, San Juan",
+   "category": "deportes",
+   "tags": [
+    "Deportes",
+    "Recomendados",
+    "Recommended"
+   ],
+   "dates": [
+    {
+     "start": "2026-12-29T19:00:00-04:00",
+     "has_time": true
+    }
+   ],
+   "next": "2026-12-29T19:00:00-04:00",
+   "date_count": 16,
+   "recurring": null,
+   "ongoing": null,
+   "price_from": 12.0,
+   "price_label": "$12",
+   "fees_extra": false,
+   "status": "on_sale",
+   "min_age": null,
+   "featured": true,
+   "kids": false,
+   "badge": "Béisbol",
+   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/42/289/m_poster.jpg",
+   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/42/289/m_banner.jpg",
+   "url": "https://boletos.prticket.com/events/es/cangrejeros26",
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=289",
+   "address": {
+    "venue": "Estadio Hiram Bithorn, San Juan",
+    "street": "Av. Franklin Delano Roosevelt",
+    "locality": "San Juan",
+    "region": "Puerto Rico"
    }
   },
   {
