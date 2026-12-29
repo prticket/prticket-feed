@@ -1,7 +1,7 @@
 Front page had no event links: 326940 chars, title='PRticket.com | Boletos para conciertos, teatro, deportes y m&aacute;s en Puerto ', '/events/' x258, sample hrefs=['https://boletos.prticket.com/events/es/frontpage', 'https://boletos.prticket.com/events/en/frontpage', 'https://boletos.prticket.com/events/es/frontpage', 'https://dgxrvn37x26wa.cloudfront.net/events/empresa/4/icons/canal/7/favicon-180x180.png', 'https://dgxrvn37x26wa.cloudfront.net/events/empresa/4/icons/canal/7/favicon-16x16.png'], blocked-page markers=['captcha']
-Using palco4's search-engine event list instead: 34 events
+Using palco4's search-engine event list instead: 36 events
 Ignoring site-wide tags: deportes y más en Puerto Rico., teatro
-Wrote 34 events to events.json (34 links on the front page)
+Wrote 36 events to events.json (36 links on the front page)
   familia     2026-12-29T15:00       -  on_sale     Museo del Niño de Carolina + Avión  [museo]
   deportes    2026-12-29T19:00     $12  on_sale     Cangrejeros de Santurce 2026  [cangrejeros26]
   conciertos  2026-12-31T22:00     $95  on_sale     BUBBLES 2027: Caleb Calloway & Friends – Takeover Vol. 2  [bubbles2027]
@@ -12,10 +12,12 @@ Wrote 34 events to events.json (34 links on the front page)
   conciertos  2027-01-09T20:00     $15  on_sale     Mauro Live Session  [mauro]
   teatro      2027-01-15T20:00     $15  on_sale     Este Año Sí Que Sí  [si-que-si]
   festivales  2027-01-16T00:00       -  on_sale     Make This Happen  [makethishappen]
+  otros       2027-01-21T00:00     $12  coming_soon Dobla Jam San Juan  [dobla-jam]
   teatro      2027-01-22T19:00  Gratis  sold_out    Primavera : Dianne de Jesús  [primavera]
   otros       2027-01-23T20:00     $12  on_sale     DRAGACADABRA :POPSTARS  [dragacadabra]
   comedia     2027-01-28T00:00     $25  on_sale     Luna y Vecky - Desconcierto  [lunayvecky]
   teatro      2027-01-28T20:00     $25  on_sale     Los Músicos Ambulantes  [musicos-ambulantes]
+  otros       2027-01-30T19:00     $25  coming_soon Alicia en el Pais de las Maravillas  [alicia]
   teatro      2027-01-30T19:00     $20  on_sale     Trolls Jr The Musical  [trolls]
   otros       2027-01-31T16:00     $45  on_sale     Enamorados de Dios  [enamorado]
   comedia     2027-02-12T20:00     $25  on_sale     Noches de Impro - En la Montaña  [ndi-morovis]

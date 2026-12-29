@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T05:37:48-04:00",
+ "generated_at": "2026-12-29T14:02:00-04:00",
  "source": "https://boletos.prticket.com/events/es/frontpage",
  "categories": [
   {
@@ -440,6 +440,43 @@
    }
   },
   {
+   "slug": "dobla-jam",
+   "id": null,
+   "title": "Dobla Jam San Juan",
+   "venue": "Abracadabra Counter Cafe",
+   "location": "Abracadabra Counter Cafe",
+   "category": "otros",
+   "tags": [],
+   "dates": [
+    {
+     "start": "2027-01-21T00:00:00-04:00",
+     "has_time": false
+    }
+   ],
+   "next": "2027-01-21T00:00:00-04:00",
+   "date_count": 1,
+   "recurring": null,
+   "ongoing": null,
+   "price_from": 12.0,
+   "price_label": "$12",
+   "fees_extra": true,
+   "status": "coming_soon",
+   "min_age": null,
+   "featured": false,
+   "kids": false,
+   "badge": null,
+   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2539/m_poster.jpg",
+   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2539/m_banner.jpg",
+   "url": "https://boletos.prticket.com/events/es/dobla-jam",
+   "buy_url": "https://boletos.prticket.com/events/es/dobla-jam",
+   "address": {
+    "venue": "Abracadabra Counter Cafe",
+    "street": "1651 Av. Maniel Fernández Juncos Santurce",
+    "locality": "San Juan",
+    "region": "San Juan"
+   }
+  },
+  {
    "slug": "primavera",
    "id": null,
    "title": "Primavera : Dianne de Jesús",
@@ -657,6 +694,43 @@
     "street": "1651 Av. Maniel Fernández Juncos Santurce",
     "locality": "San Juan",
     "region": "San Juan"
+   }
+  },
+  {
+   "slug": "alicia",
+   "id": null,
+   "title": "Alicia en el Pais de las Maravillas",
+   "venue": "Centro de Bellas Artes de Caguas",
+   "location": "Centro de Bellas Artes de Caguas",
+   "category": "otros",
+   "tags": [],
+   "dates": [
+    {
+     "start": "2027-01-30T19:00:00-04:00",
+     "has_time": true
+    }
+   ],
+   "next": "2027-01-30T19:00:00-04:00",
+   "date_count": 1,
+   "recurring": null,
+   "ongoing": null,
+   "price_from": 25.0,
+   "price_label": "$25",
+   "fees_extra": true,
+   "status": "coming_soon",
+   "min_age": null,
+   "featured": false,
+   "kids": false,
+   "badge": null,
+   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/385/2540/m_poster.jpg",
+   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/385/2540/m_banner.jpg",
+   "url": "https://boletos.prticket.com/events/es/alicia",
+   "buy_url": "https://boletos.prticket.com/events/es/alicia",
+   "address": {
+    "venue": "Centro de Bellas Artes de Caguas",
+    "street": "Calle Padial, Ezq. C. Ruiz Belvis",
+    "locality": "Caguas",
+    "region": "Puerto Rico"
    }
   },
   {
