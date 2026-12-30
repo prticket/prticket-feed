@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T02:30:11-04:00",
+ "generated_at": "2026-12-30T17:25:21-04:00",
  "source": "https://boletos.prticket.com/events/es/frontpage",
  "categories": [
   {
@@ -193,7 +193,7 @@
   },
   {
    "slug": "cangrejeras",
-   "id": null,
+   "id": "485",
    "title": "Cangrejeras de Santurce - Temporada 2027",
    "venue": "Coliseo Roberto Clemente",
    "location": "Coliseo Roberto Clemente",
@@ -260,7 +260,7 @@
    "price_from": 10.0,
    "price_label": "$10",
    "fees_extra": true,
-   "status": "coming_soon",
+   "status": "on_sale",
    "min_age": null,
    "featured": true,
    "kids": false,
@@ -268,7 +268,7 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/12/485/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/12/485/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/cangrejeras",
-   "buy_url": "https://boletos.prticket.com/events/es/cangrejeras",
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=485",
    "address": {
     "venue": "Coliseo Roberto Clemente",
     "street": "Av. Franklin Delano Roosevelt",
