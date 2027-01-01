@@ -1,9 +1,8 @@
 Front page had no event links: 326940 chars, title='PRticket.com | Boletos para conciertos, teatro, deportes y m&aacute;s en Puerto ', '/events/' x258, sample hrefs=['https://boletos.prticket.com/events/es/frontpage', 'https://boletos.prticket.com/events/en/frontpage', 'https://boletos.prticket.com/events/es/frontpage', 'https://dgxrvn37x26wa.cloudfront.net/events/empresa/4/icons/canal/7/favicon-180x180.png', 'https://dgxrvn37x26wa.cloudfront.net/events/empresa/4/icons/canal/7/favicon-16x16.png'], blocked-page markers=['captcha']
-Using palco4's search-engine event list instead: 35 events
+Using palco4's search-engine event list instead: 32 events
 Ignoring site-wide tags: deportes y más en Puerto Rico., teatro
-Wrote 35 events to events.json (36 links on the front page)
+Wrote 32 events to events.json (33 links on the front page)
   note: museo: no upcoming date found (add 'dates' or 'ongoing' in overrides.json if this is wrong)
-  conciertos  2026-12-31T22:00     $95  on_sale     BUBBLES 2027: Caleb Calloway & Friends – Takeover Vol. 2  [bubbles2027]
   comedia     2027-01-02T20:00     $25  on_sale     Kiko Blade: Cristiano a Medias  [cristiano]
   conciertos  2027-01-05T19:30     $30  on_sale     Tradicional Bailable Víspera de Reyes  [tradicionalbailedelavisperadereyes]
   deportes    2027-01-08T19:30     $10  on_sale     Cangrejeras de Santurce - Temporada 2027  [cangrejeras]
@@ -33,8 +32,6 @@ Wrote 35 events to events.json (36 links on the front page)
   teatro      2027-04-24T20:00     $21  on_sale     The Sound of Magic  [sound-magic]
   conciertos  2027-04-25T16:30     $25  on_sale     Ricky Colón: Esencia  [rickycolonesencia]
   deportes    Abono · Temporad    $325  on_sale     Cangrejeras de Santurce: Abono LVSF 2027  [cangrejeras-santurce-27]
-  comedia     Streaming · acce     $30  on_sale     El Guaynabito de Corozal + Me Casé con una Boricua  [bundle-borimbiano]
   familia     Alquiler por día       -  on_sale     Gazebos y Área de Juegos  [la-marquesa2]
-  comedia     Streaming · acce     $22  on_sale     Gianluca Perotti: El Guaynabito de Corozal  [guaynabito-corozal]
   familia     Miércoles a domi      $8  on_sale     Parque Forestal La Marquesa  [entrada]
   familia     Reservaciones ha       -  on_sale     Salón de Actividades  [la-marquesa3]

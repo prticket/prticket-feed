@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T22:43:42-04:00",
+ "generated_at": "2027-01-01T04:21:36-04:00",
  "source": "https://boletos.prticket.com/events/es/frontpage",
  "categories": [
   {
@@ -36,43 +36,6 @@
   }
  ],
  "events": [
-  {
-   "slug": "bubbles2027",
-   "id": "2231",
-   "title": "BUBBLES 2027: Caleb Calloway & Friends – Takeover Vol. 2",
-   "venue": "Club Brava",
-   "location": "Club Brava",
-   "category": "conciertos",
-   "tags": [],
-   "dates": [
-    {
-     "start": "2026-12-31T22:00:00-04:00",
-     "has_time": true
-    }
-   ],
-   "next": "2026-12-31T22:00:00-04:00",
-   "date_count": 1,
-   "recurring": null,
-   "ongoing": null,
-   "price_from": 95.0,
-   "price_label": "$95",
-   "fees_extra": true,
-   "status": "on_sale",
-   "min_age": null,
-   "featured": false,
-   "kids": false,
-   "badge": "Fin de año",
-   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/50/2231/m_poster.jpg",
-   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/50/2231/m_banner.jpg",
-   "url": "https://boletos.prticket.com/events/es/bubbles2027",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2231",
-   "address": {
-    "venue": "Club Brava",
-    "street": "6063 Av. Isla Verde",
-    "locality": "Carolina",
-    "region": "Puerto Rico"
-   }
-  },
   {
    "slug": "cristiano",
    "id": "2496",
@@ -1309,38 +1272,6 @@
    }
   },
   {
-   "slug": "bundle-borimbiano",
-   "id": "2508",
-   "title": "El Guaynabito de Corozal + Me Casé con una Boricua",
-   "venue": "Online venue",
-   "location": "Streaming en línea · 2 shows",
-   "category": "comedia",
-   "tags": [],
-   "dates": [],
-   "next": null,
-   "date_count": 0,
-   "recurring": null,
-   "ongoing": "Streaming · acceso por 48 horas",
-   "price_from": 30.0,
-   "price_label": "$30",
-   "fees_extra": true,
-   "status": "on_sale",
-   "min_age": null,
-   "featured": false,
-   "kids": false,
-   "badge": "2 shows",
-   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/6/2508/m_poster.jpg",
-   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/6/2508/m_banner.jpg",
-   "url": "https://boletos.prticket.com/events/es/bundle-borimbiano",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2508",
-   "address": {
-    "venue": "Online venue",
-    "street": "SAN JUAN",
-    "locality": "SAN JUAN",
-    "region": "PUERTO RICO"
-   }
-  },
-  {
    "slug": "la-marquesa2",
    "id": "1306",
    "title": "Gazebos y Área de Juegos",
@@ -1376,38 +1307,6 @@
     "street": "PR-834",
     "locality": "Guaynabo",
     "region": "Guaynabo"
-   }
-  },
-  {
-   "slug": "guaynabito-corozal",
-   "id": "2502",
-   "title": "Gianluca Perotti: El Guaynabito de Corozal",
-   "venue": "Online venue",
-   "location": "Streaming en línea",
-   "category": "comedia",
-   "tags": [],
-   "dates": [],
-   "next": null,
-   "date_count": 0,
-   "recurring": null,
-   "ongoing": "Streaming · acceso por 48 horas",
-   "price_from": 22.0,
-   "price_label": "$22",
-   "fees_extra": true,
-   "status": "on_sale",
-   "min_age": null,
-   "featured": false,
-   "kids": false,
-   "badge": "Streaming",
-   "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/6/2502/m_poster.jpg",
-   "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/6/2502/m_banner.jpg",
-   "url": "https://boletos.prticket.com/events/es/guaynabito-corozal",
-   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2502",
-   "address": {
-    "venue": "Online venue",
-    "street": "SAN JUAN",
-    "locality": "SAN JUAN",
-    "region": "PUERTO RICO"
    }
   },
   {
