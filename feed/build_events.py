@@ -50,7 +50,7 @@ HERE = Path(__file__).resolve().parent
 NON_EVENT_SLUGS = {
     "frontpage", "search", "registroUsuario", "contactaConNosotros",
     "privacyPolicy", "cookiePolicy", "comprarEvento", "legalInformation",
-    "empresa", "img_web",
+    "empresa", "img_web", "eventosRecinto",
 }
 
 CATEGORIES = [
@@ -619,7 +619,8 @@ def main(argv=None) -> int:
     today = now.date()
 
     out = Path(args.out)
-    overrides = {k: v for k, v in load_json(Path(args.overrides), {}).items() if not k.startswith("_")}
+    raw_overrides = load_json(Path(args.overrides), {})
+    overrides = {k: v for k, v in raw_overrides.items() if not k.startswith("_")}
     prev_data = load_json(out, {})
     previous = {e["slug"]: e for e in prev_data.get("events", []) + prev_data.get("cancelled", [])}
     source = Source(args.source_dir, args.delay)
@@ -640,6 +641,21 @@ def main(argv=None) -> int:
         print("Front page had no event links: " + describe_page(front))
         slugs = list(info)
         print(f"Using palco4's search-engine event list instead: {len(slugs)} events")
+    # Venues listed in overrides.json "_venues" ({"328": "Abracadabra Counter Cafe"}): every event on
+    # palco4's page for that venue is included and tagged with the venue number, for venue landing pages.
+    venue_of: dict[str, list[int]] = {}
+    for vid in raw_overrides.get("_venues", {}) or {}:
+        try:
+            vhtml = source.get_url(f"{BASE}/{LANG}/eventosRecinto?idRecinto={int(vid)}")
+        except Exception as err:  # noqa: BLE001
+            print(f"Could not read venue {vid}: {err}")
+            continue
+        found = event_slugs(vhtml)
+        print(f"Venue {vid}: {len(found)} events")
+        for s_ in found:
+            venue_of.setdefault(s_, []).append(int(vid))
+            if s_ not in slugs:
+                slugs.append(s_)
     slugs += [s for s, o in overrides.items() if o.get("include") and s not in slugs]
     if not slugs:
         print("ERROR: no event links found on the front page. events.json left unchanged.", file=sys.stderr)
@@ -703,6 +719,8 @@ def main(argv=None) -> int:
         a = info.get(e["slug"])
         if a and any(a.values()):
             e["address"] = a
+        if e["slug"] in venue_of:
+            e["venue_ids"] = venue_of[e["slug"]]
     if len(previous) == len(everything) and [previous.get(e["slug"]) for e in everything] == everything:
         print(f"No changes ({len(events)} events); {out} left as is.")
         return 0
