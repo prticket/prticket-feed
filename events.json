@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T04:21:36-04:00",
+ "generated_at": "2027-01-02T13:54:47-04:00",
  "source": "https://boletos.prticket.com/events/es/frontpage",
  "categories": [
   {
@@ -234,7 +234,10 @@
     "street": "1651 Av. Maniel Fernández Juncos Santurce",
     "locality": "San Juan",
     "region": "San Juan"
-   }
+   },
+   "venue_ids": [
+    328
+   ]
   },
   {
    "slug": "puertoricosekaijucon",
@@ -314,7 +317,10 @@
     "street": "1651 Av. Maniel Fernández Juncos Santurce",
     "locality": "San Juan",
     "region": "San Juan"
-   }
+   },
+   "venue_ids": [
+    328
+   ]
   },
   {
    "slug": "si-que-si",
@@ -404,7 +410,7 @@
   },
   {
    "slug": "dobla-jam",
-   "id": null,
+   "id": "2539",
    "title": "Dobla Jam San Juan",
    "venue": "Abracadabra Counter Cafe",
    "location": "Abracadabra Counter Cafe",
@@ -423,7 +429,7 @@
    "price_from": 12.0,
    "price_label": "$12",
    "fees_extra": true,
-   "status": "coming_soon",
+   "status": "on_sale",
    "min_age": null,
    "featured": false,
    "kids": false,
@@ -431,13 +437,16 @@
    "image": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2539/m_poster.jpg",
    "banner": "https://dgxrvn37x26wa.cloudfront.net/events/img_web/3/328/2539/m_banner.jpg",
    "url": "https://boletos.prticket.com/events/es/dobla-jam",
-   "buy_url": "https://boletos.prticket.com/events/es/dobla-jam",
+   "buy_url": "https://boletos.prticket.com/events/es/comprarEvento?idEvento=2539",
    "address": {
     "venue": "Abracadabra Counter Cafe",
     "street": "1651 Av. Maniel Fernández Juncos Santurce",
     "locality": "San Juan",
     "region": "San Juan"
-   }
+   },
+   "venue_ids": [
+    328
+   ]
   },
   {
    "slug": "primavera",
@@ -517,7 +526,10 @@
     "street": "1651 Av. Maniel Fernández Juncos Santurce",
     "locality": "San Juan",
     "region": "San Juan"
-   }
+   },
+   "venue_ids": [
+    328
+   ]
   },
   {
    "slug": "lunayvecky",
@@ -657,7 +669,10 @@
     "street": "1651 Av. Maniel Fernández Juncos Santurce",
     "locality": "San Juan",
     "region": "San Juan"
-   }
+   },
+   "venue_ids": [
+    328
+   ]
   },
   {
    "slug": "alicia",
@@ -883,7 +898,10 @@
     "street": "1651 Av. Maniel Fernández Juncos Santurce",
     "locality": "San Juan",
     "region": "San Juan"
-   }
+   },
+   "venue_ids": [
+    328
+   ]
   },
   {
    "slug": "quien-mato-a-rene",
